@@ -1,6 +1,6 @@
 # Yumu Drop — Privacy Policy
 
-[Türkçe](gizlilik-politikasi.md) · [Deleting your data](#delete)
+[Türkçe](gizlilik-politikasi.md) · [Terms of service](terms-of-service.md) · [Deleting your data](#delete)
 
 Last updated: 13 November 2026
 

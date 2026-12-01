@@ -1,9 +1,9 @@
-# Yumu Drop — Gizlilik / Privacy
+# Yumu Drop — Gizlilik ve Koşullar / Privacy and Terms
 
 YEETS! Games
 
-- Türkçe: [Gizlilik politikası](gizlilik-politikasi.md) · [Hesap ve veri silme](gizlilik-politikasi.md#silme)
-- English: [Privacy policy](privacy-policy.md) · [Account and data deletion](privacy-policy.md#delete)
+- Türkçe: [Gizlilik politikası](gizlilik-politikasi.md) · [Kullanım koşulları](kullanim-kosullari.md) · [Hesap ve veri silme](gizlilik-politikasi.md#silme)
+- English: [Privacy policy](privacy-policy.md) · [Terms of service](terms-of-service.md) · [Account and data deletion](privacy-policy.md#delete)
 
 **Oyuna erişemiyorsan** [Yumu Drop veri silme başvurusu gönder](mailto:yeetsgames45@gmail.com?subject=Yumu%20Drop%20veri%20silme).
 Başvurunun nasıl değerlendirildiği Türkçe silme bölümünde yazar.

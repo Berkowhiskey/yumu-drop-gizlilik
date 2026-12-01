@@ -1,6 +1,6 @@
 # Yumu Drop — Gizlilik Politikası
 
-[English](privacy-policy.md) · [Verilerini silme](#silme)
+[English](privacy-policy.md) · [Kullanım koşulları](kullanim-kosullari.md) · [Verilerini silme](#silme)
 
 Son güncelleme: 13 Kasım 2026
 
