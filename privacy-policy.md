@@ -2,35 +2,81 @@
 
 [Türkçe](gizlilik-politikasi.md) · [Terms of service](terms-of-service.md) · [Deleting your data](#delete)
 
-Last updated: 13 November 2026
+Last updated: 4 December 2026
 
 Yumu Drop is developed under the **YEETS! Games** brand. For privacy
 questions and deletion requests, contact
 [yeetsgames45@gmail.com](mailto:yeetsgames45@gmail.com).
 
-> Closed test version. The controller's full legal identity, the lawful
-> grounds for processing and the international transfer mechanism under the
-> KVKK, and the target age groups will be verified and added to both
-> language versions before production release.
+**Data controller: BERK İÇLİ (operating under the YEETS! Games brand).**
 
 ## In short
 
-You can play Yumu Drop offline and without an account. Joining the tester
-leaderboard is optional. When you select **JOIN** (KATIL), the game creates
-an anonymous account for you and your score is stored on a server abroad.
-The game has no ads or analytics, and we do not sell your data.
+- You can play Yumu Drop without an account. The game is for ages 13 and
+  over.
+- The game shows **ads** through Google's AdMob service. For ads, Google
+  processes your device's advertising ID, your IP address and information
+  about how you use the app ([Ads](#ads)).
+- The **online leaderboard** is optional. When you select **JOIN** (KATIL),
+  the game creates an anonymous account for you and your score is stored
+  on a server abroad.
+- The **Coin wallet** is optional. When you select **OPEN WALLET** (CÜZDANI
+  AÇ), a separate anonymous account is created; your Coin and what you
+  bought with Coin are stored on the same server. Linking the wallet to a
+  Google account is optional too.
+- We do not sell your data. The game has no analytics tool of our own.
 
 ## Information stored on your device
 
-Your settings, mission and career progress, selected costume and theme,
+Your settings, mission and career progress, selected costume and theme, owned profile avatars,
 and the details of your **10 best local runs** (score, device date, costume,
 stage and best combo) stay on your device. The online leaderboard does
 not send that historical list. If you join, the game also stores your
 refresh token, nickname selection and highest score awaiting submission
+on your device. If you opened a wallet, the wallet account's session token
+and a record of runs not yet sent are kept on your device too. The
+progress of items you unlock by watching ads and your ad choice are also
 on your device. Uninstalling the game or clearing app data removes local
-records. For the server account, follow the [deletion steps](#delete).
+records. For the server accounts, follow the [deletion steps](#delete).
 
-## When you join the tester leaderboard
+<a id="ads"></a>
+
+## Ads
+
+The game shows ads through Google's AdMob service: at the end of a run
+every few runs, and when you choose **WATCH AD** (REKLAM İZLE) to continue
+with **ONE MORE LIFE?** (BİR CAN DAHA?) or to unlock some costumes.
+
+- To show ads, measure them and prevent fraud, AdMob collects the
+  following and shares it with Google: your device's advertising ID and
+  app set ID; your IP address (which may be used to estimate your general
+  location); your interactions in the app (launches, taps, video views);
+  crash and performance information. The game does not ask for location
+  permission.
+- Google processes this data under its own policies:
+  [Google Privacy Policy](https://policies.google.com/privacy) and
+  [How Google uses information from sites or apps that use its services](https://policies.google.com/technologies/partner-sites).
+  We do not see this data; we receive only aggregate ad reports from
+  Google.
+- In the European Economic Area, the United Kingdom and Switzerland, the
+  game asks for your consent with Google's consent form before the first
+  ad. You can change your choice with **AD PRIVACY** (REKLAM TERCİHLERİ)
+  in the settings.
+- You can reset or delete your advertising ID in your Android settings.
+- Ads are rated "Teen (T)" at most. The game is not marked as directed at
+  children.
+
+In countries where Google's form is not shown (including Türkiye),
+the game's **AD CONSENT** (REKLAM İZNİ) page asks for your explicit
+consent to personalised ads when you first reach the menu. **ALLOW**
+(İZİN VER) and **DON'T ALLOW** (İZİN VERME) are equal choices. With no
+answer, when you go back or when you do not allow, ads are not
+personalised. You can still play. You can change or withdraw your choice
+in Settings → **AD PRIVACY** (REKLAM TERCİHLERİ).
+Even for non-personalised ads, Google processes IP addresses, device
+identifiers and diagnostics; this choice does not stop all data transfers.
+
+## When you join the online leaderboard
 
 When you tap **JOIN** (KATIL) on the globe tab of the **LEADERBOARDS**
 (REKORLAR) screen, the game connects to Supabase over HTTPS. Your account uses a randomly generated unique identifier.
@@ -47,82 +93,197 @@ email, phone number or location. Nicknames come from built-in word lists.
   written to the leaderboard database.
 - The server stores each account's best Arcade score, the times the score
   was achieved and last submitted, the run ID, season, Yumu number and
-  nickname list selections. Score submissions and
+  nickname list selections and equipped profile avatar ID. Your ownership
+  list and avatars you merely preview are not sent. Score submissions and
   leaderboard access are tied to the session.
-- Other leaderboard participants may receive your nickname, Yumu number,
+- Other leaderboard participants may receive your nickname, Yumu number, equipped avatar,
   score, rank and the UTC day of the score. The leaderboard does not
   provide your account ID, session tokens or IP address to other players.
   The list may show the top 10 and up to 10 players in your own ranking group.
 
-**STOP SHARING** (PAYLAŞIMI DURDUR) stops new score submissions. Use
+**STOP SHARING** (PAYLAŞIMI DURDUR) stops new score and profile (name/avatar) submissions. Use
 **DELETE MY DATA** (VERİLERİMİ SİL) to remove the account and its score entry.
+
+## Coin wallet
+
+Coin is an in-game score: you earn it by playing and spend it on costumes
+and themes. It cannot be bought with real money and has no monetary value.
+
+The wallet is optional and opens only when you select **OPEN WALLET**
+(CÜZDANI AÇ). A separate anonymous account, apart from the leaderboard, is
+created for it; no name, email or phone number is asked for.
+
+- While the wallet is open, the game sends the landings of each eligible
+  run (their order, timing, and perfect, ring and rescue details), daily
+  goal counters and Coin spending to the server. The server stores your
+  balance, Coin movements, items bought with Coin, daily goals and the day
+  you last used the wallet.
+- We process this information to count Coin correctly, keep it safe and
+  prevent abuse (for example, a daily earning cap). It is not shown to
+  other players and not used for advertising.
+- As with the leaderboard, Supabase may process your IP address and
+  technical client information during a session.
+- Runs played without internet wait on your device and are sent once you
+  are connected.
+- Joining the leaderboard does not open a wallet; deleting the wallet does
+  not delete the leaderboard account.
+
+## When you link your wallet to a Google account
+
+Linking your wallet to a Google account is optional; you can play without
+it. If you link it, you can bring your wallet back when you change phones
+or reinstall the game. If you do not, the wallet is tied only to the
+account on this device.
+
+- You sign in to Google in your browser, on Google's own page. The game
+  never sees your Google password and sends none of your game data to
+  Google.
+- During sign-in, Google gives our service provider Supabase your Google
+  account ID, email address, name and a link to your profile picture. This
+  information is stored on the same server as your wallet, in Supabase's
+  identity system. Your device keeps only the session token and the
+  account number.
+- We process this information to find your wallet again on another device
+  and to manage your account. It is not shown in the game, not added to
+  the leaderboard and not given to other players; it is not used to email
+  you or for advertising. Your leaderboard account is separate, and linking
+  does not change it.
+- For each device's session, Supabase may process your IP address and
+  technical client information, as it does for the leaderboard.
+
+If your Google account already has another wallet, the game shows the
+balance of both wallets and asks which one to use. Balances are never
+combined. The wallet you do not choose is not deleted at once but frozen:
+it cannot be used, does not pass to another account and is deleted after
+30 days. If you keep the wallet on this device, your Google account details
+and email address are removed from the other wallet. If you cancel,
+nothing changes in either wallet.
+
+Signing out of Google closes the session on that device only. The wallet
+stays linked to your Google account so that you can bring it back later.
+You can also remove this connection's access from your Google account;
+that does not delete the information on the server. To delete it, follow
+the [steps below](#delete).
 
 ## Purposes and international transfers
 
-We process information to provide the leaderboard, manage sessions,
-protect the service from abuse and respond to data requests. After you
-join, this information is collected through the requests the game sends.
-We receive the information you provide in a support request by email and
-use it to assess and respond to your request.
+We process information to provide the services you choose (leaderboard,
+Coin wallet, Google link), manage sessions, protect the service from abuse,
+show ads and respond to data requests. We receive the information you
+provide in a support request by email and use it to assess and respond to
+your request.
 
-Supabase Inc. provides the leaderboard infrastructure. The project's
-database is hosted in Stockholm, Sweden. Leaderboard and session data
-sent to the service from Türkiye are processed abroad. This transfer takes
-place only when you choose to join the tester leaderboard, at a point where
-this notice is available to you. The legal characterisation under Articles 5
-and 9 of the Turkish KVKK will be settled with expert advice and added to
-this text before production release.
+Our service providers:
+
+- **Supabase Inc.:** leaderboard, Coin wallet and Google link. The database
+  is hosted in Stockholm, Sweden.
+- **Google (AdMob):** ads. Google may also process data in other countries,
+  including the United States.
+
+Data sent to these services from Türkiye is processed abroad. Leaderboard
+and wallet data is sent only when you select **JOIN** or **OPEN WALLET**;
+ad data may be sent while the advertising service is used.
+
+For processing conditions under Turkish law:
+
+- Information needed to set up and provide the leaderboard, wallet and
+  Google-link services you choose is processed for entering into or
+  performing a contract (KVKK Article 5(2)(c)).
+- Service security, abuse prevention, logs and showing, measuring and
+  securing non-personalised ads rely on legitimate interests, provided
+  your fundamental rights and freedoms are not harmed
+  (Article 5(2)(f)). Processing for non-personalised ads does not rely on
+  explicit consent; Google's own policies also apply.
+- Personalised ads rely on your explicit consent (Article 5(1)). Where
+  Google's form is not shown, consent is given on **AD CONSENT**
+  (REKLAM İZNİ) and may be withdrawn in Settings → **AD PRIVACY**
+  (REKLAM TERCİHLERİ); where the form is shown, its choices apply.
+
+The leaderboard and wallet screens explain storage in Sweden before
+**JOIN** and **OPEN WALLET**; selecting these buttons gives your consent
+to the transfer. Where Google's form is not shown, **AD CONSENT**
+(REKLAM İZNİ) also explains processing of personalisation data abroad,
+including in the United States.
 
 ## Retention
 
 | Record | Retention and deletion |
 | --- | --- |
-| Active account, score and nickname | Until successful account deletion or the end-of-season cleanup. After the test season closes, these records are deleted within 30 days. |
-| Sessions, refresh tokens and session IP / client information | Linked to the account and may remain until account deletion. Account deletion includes the associated session records. |
-| API request logs (including IP addresses) | One day on the current Free plan. |
-| Auth audit records (including IP addresses) | Not written to the project database. Kept only in the provider's log system; one hour on the current Free plan. |
-| Database backups | The current Free plan includes no automatic provider database backups, and no separate backups are made. |
+| Leaderboard account, score and nickname | Until the account is deleted or the season closes. After the season closes, these records are deleted within 30 days. |
+| Coin wallet: balance, Coin movements, items bought with Coin, run and daily goal records | Until you delete the wallet. A wallet not used at all for 12 months is deleted together with its account. |
+| Wallet frozen in a Google conflict | 30 days; then deleted together with its account. |
+| Sessions, refresh tokens and session IP / client information (for both accounts) | Linked to the account and may remain until account deletion. Account deletion includes the associated session records. |
+| API request logs (including IP addresses) | One day. |
+| Auth audit records (including IP addresses) | Not written to the project database. Kept only in the provider's log system; one hour. |
+| Google link (Google account ID, email address, name, profile picture link) | Until the wallet account is deleted or the Google account is handed over to another wallet. On hand-over, this information is removed from the previous wallet account. |
+| Ad data | Under Google's own retention rules ([Google Privacy Policy](https://policies.google.com/privacy)). |
+| Database backups | The provider makes no automatic database backups, and no separate backups are made. |
 | Deletion and support requests (email) | The email is deleted once the request is resolved. The date, Yumu number and outcome of the request are kept as a record. |
 
-If the plan or provider changes, these periods may change; this policy is
-updated before such a change takes effect.
+Because no real money is involved, Coin movements are not kept as
+financial records. If the plan or provider changes, these periods may
+change; this policy is updated before such a change takes effect.
 
 <a id="delete"></a>
 
 ## Deleting your data
 
-**In the game:** On the globe tab of the **LEADERBOARDS** (REKORLAR)
+**Leaderboard account, in the game:** On the globe tab of the **LEADERBOARDS** (REKORLAR)
 screen, tap **DELETE MY DATA** (VERİLERİMİ SİL) and tap again to confirm. When deletion succeeds, the
 anonymous account and its associated active score, nickname and session
-records are removed. To remove local records and settings, clear the app's
-data or uninstall the game.
+records are removed.
+
+**Coin wallet, in the game:** In the settings, tap **DELETE MY WALLET**
+(CÜZDANIMI SİL) and confirm with **SURE? DELETE** (EMİN MİSİN? SİL). Your
+wallet, Coin, items bought with Coin, run records and wallet account
+(together with any Google link) are deleted at once and for good. This
+cannot be undone; your leaderboard account and records stay.
+
+To remove local records and settings, clear the app's data or uninstall
+the game.
 
 **Outside the game:** [Send a Yumu Drop data deletion request](mailto:yeetsgames45@gmail.com?subject=Yumu%20Drop%20data%20deletion).
-Include your Yumu number. Other players can see Yumu numbers, nicknames
-and score entries, so those details alone do not establish ownership.
-Requests are therefore handled under this rule:
+We will inform you of the outcome by email. Do not email session tokens or
+passwords.
 
-- If the account has not connected to the server at all in the **7 days**
-  before the request, it is treated as no longer used on any device. The
-  account and its associated score, nickname and session records are
-  deleted within 30 days of the request.
-- If the account has connected in the last 7 days, it is still in use on a
-  device. Deletion must then be done with **DELETE MY DATA** in the game on
-  that device; the account is not deleted on request. If you can no longer
-  reach that device, write to us and we will look for another way to verify
-  your request together.
-
-We will inform you of the outcome by email. Accounts that never submitted a
-score have no Yumu number; they are deleted in the end-of-season cleanup.
-Do not email session tokens or passwords.
+- **Leaderboard account:** include your Yumu number. Other players can see
+  Yumu numbers, nicknames and score entries, so those details alone do not
+  establish ownership. Requests are therefore handled under this rule:
+  - If the account has not connected to the server at all in the **7
+    days** before the request, it is treated as no longer used on any
+    device. The account and its associated score, nickname and session
+    records are deleted within 30 days of the request.
+  - If the account has connected in the last 7 days, it is still in use on
+    a device. Deletion must then be done with **DELETE MY DATA** in the
+    game on that device; the account is not deleted on request. If you can
+    no longer reach that device, write to us and we will look for another
+    way to verify your request together.
+  - Accounts that never submitted a score have no Yumu number; they are
+    deleted in the end-of-season cleanup.
+- **Coin wallet linked to Google:** send the request from the email
+  address of the Google account linked to the wallet. That address proves
+  ownership; the wallet and its account are deleted within 30 days.
+- **Coin wallet not linked to Google:** its ownership cannot be proven
+  outside the game. You can delete the wallet in the game; if you can no
+  longer reach your device, the wallet is deleted on its own after 12
+  months without use.
+- **Ad data:** you can reset or delete your advertising ID in your Android
+  settings. For data Google keeps, use
+  [Google's privacy tools](https://myaccount.google.com/data-and-privacy).
 
 ## Children and parents
 
-The game has no ads, analytics, chat or free-text fields. The online
-leaderboard is optional, uses anonymous accounts and does not ask for a
-real name, email, phone number or location. Parents and legal guardians
-can send privacy questions or deletion requests to the contact address
-above.
+Yumu Drop is for players aged 13 and over and is not marked as directed
+at children. The game has no chat or free-text fields; nicknames come from
+built-in lists. The leaderboard and the wallet are optional, use anonymous
+accounts and do not ask for a real name, email, phone number or location.
+Parents and legal guardians can send privacy questions or deletion
+requests to the contact address above.
+
+The game does not ask for your age or date of birth. In countries
+where Google's form is not shown, personalisation is enabled only by
+**ALLOW** (İZİN VER); otherwise non-personalised ads are shown. Where
+the form is shown, Google's form choices apply.
 
 ## Your rights and requests
 

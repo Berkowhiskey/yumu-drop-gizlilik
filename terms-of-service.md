@@ -2,19 +2,20 @@
 
 [Türkçe](kullanim-kosullari.md) · [Privacy policy](privacy-policy.md)
 
-Last updated: 28 November 2026
+Last updated: 4 December 2026
 
 The rules for playing Yumu Drop, using its online features and accessing
 digital content.
 
 > **At a glance.** Yumu Drop is provided by YEETS! Games and is intended for
-> players aged 13 and over. The world leaderboard is optional. Virtual items
-> and Coin are for use inside the game.
+> players aged 13 and over. The world leaderboard and the Coin wallet are
+> optional. Virtual items and Coin are for use inside the game.
 >
-> Real-money purchases are planned but are not enabled in the version
-> reviewed for this document. The purchase and advertising terms below apply
-> only when those features are actually made available. A preview or "coming
-> soon" label is not a purchase.
+> The game contains ads; rewarded ads are optional. Coin is an in-game score
+> earned by playing: it cannot be bought with real money and has no monetary
+> value. This version has no real-money purchases; the purchase terms below
+> apply once that feature is added. A preview or "coming soon" label is not a
+> purchase.
 >
 > This summary does not replace the full terms below.
 
@@ -66,9 +67,11 @@ game profile as explained in the [Privacy Policy](privacy-policy.md). It does
 not require you to publish an email address.
 
 Rankings may change as scores arrive, rules or seasons change, or invalid
-records are corrected. Scores are not guaranteed to be fully verified against
-gameplay. A rank or score does not create a right to money, prizes or any
-particular position. Any competition with prizes would need separate,
+records are corrected. The world leaderboard is unverified: the server does
+not replay gameplay, and scores are not guaranteed to match gameplay. When a
+season closes, that season's leaderboard records are deleted within 30 days.
+A rank or score does not create a right to money, prizes or any particular
+position. Any competition with prizes would need separate,
 published rules.
 
 ## 05 · Profiles and saved progress
@@ -80,8 +83,11 @@ device. Online features can use anonymous credentials stored locally.
 Uninstalling the game, clearing its data, losing your device or losing
 anonymous credentials may prevent recovery of progress or access to an
 anonymous profile. Do not assume cloud backup, cross-device synchronization
-or restoration is available unless the game expressly offers it. Statutory
-rights relating to purchased content remain unaffected.
+or restoration is available unless the game expressly offers it. If you link
+your Coin wallet to your Google account, you can restore it on another
+device. A wallet not linked to Google cannot be brought back after you
+uninstall the game, clear its data or lose your device. Statutory rights
+relating to purchased content remain unaffected.
 
 Previewing an avatar, appearance or theme is separate from owning or
 equipping it. Only content you have legitimately unlocked or obtained can be
@@ -89,16 +95,24 @@ used as owned content. A preview alone does not change your saved selection.
 
 ## 06 · Coin and digital items
 
-Where enabled, Coin can be earned through eligible gameplay and daily goals,
-or obtained through expressly offered Coin packs. Skins, themes and avatars
-are digital content for use within Yumu Drop. Unlock routes, requirements and
-Coin prices are shown in the game. Features may differ between versions.
+Coin is an in-game score earned through eligible runs, the first lesson and
+daily goals. In this version Coin cannot be bought with real money; Coin
+packs are shown as "COMING SOON". Skins, themes and avatars are digital
+content for use within Yumu Drop. Unlock routes (Coin, watching ads or
+missions), requirements and Coin prices are shown in the game. Features may
+differ between versions.
 
-Coin is a virtual game balance, not a deposit, investment or payment
-instrument. It has no cash-out value and cannot be exchanged for money,
-transferred to other players or sold outside the game through any service we
-provide. Buying Coin grants a right to use that balance under these terms,
-rather than ownership of real currency.
+Coin is a virtual game score, not a deposit, investment or payment
+instrument. It has no monetary value: it cannot be cashed out, exchanged for
+money, transferred to other players or sold outside the game.
+
+The Coin wallet is optional and opens with **OPEN WALLET** (CÜZDANI AÇ). If
+you delete it with **DELETE MY WALLET** (CÜZDANIMI SİL) in the settings, your
+balance, what you bought with Coin and the wallet account are deleted at once
+and for good. A wallet not used at all for 12 months is deleted too. If your
+Google account already has another wallet, the one you do not choose is
+frozen and deleted after 30 days. See the [Privacy Policy](privacy-policy.md)
+for details.
 
 We may balance future earning rates, goals and catalog offers. Changes must
 respect applicable law and any existing purchase commitments. We will not
@@ -111,9 +125,9 @@ transfer to a released version.
 
 ## 07 · Real-money purchases and refunds
 
-**Real-money payments are not currently enabled in the reviewed version.** If
-purchases are introduced, you may be offered Coin packs or specific digital
-items. There is no obligation to buy them to agree to these terms.
+**This version has no real-money payments.** If purchases are added, you may
+be offered Coin packs or specific digital items; these terms will be updated
+before then. There is no obligation to buy them to agree to these terms.
 
 Before confirming a purchase, check the item, amount, total price, currency
 and any taxes shown in the authorized checkout. The checkout price is the
@@ -140,10 +154,10 @@ applicable law. Contact us if you believe an adjustment is incorrect.
 
 ## 08 · Advertisements and rewards
 
-If advertising is enabled in your version, the game may show advertisements
-at disclosed points. Optional rewarded offers may include an extra life or
-progress toward unlocking an item. The offer must identify the reward and its
-requirements before you choose it.
+The game shows ads through Google AdMob: at the end of a run every few runs,
+and in rewarded ads you choose. Rewarded ads are optional; they offer an
+extra life or progress toward unlocking an item. The offer identifies the
+reward and its requirements before you choose it.
 
 A reward is granted after the required completion is confirmed. Ad
 availability can vary by region, connection and provider. Starting an ad, an
@@ -151,7 +165,8 @@ interrupted ad or an unavailable ad does not by itself confirm completion. If
 you complete an offer and the reward is missing, contact support.
 
 Advertising privacy choices and any legally required consent are handled
-separately from these terms. Following an advertisement can take you to
+separately from these terms: Settings → **AD PRIVACY** (REKLAM TERCİHLERİ)
+and [Privacy Policy → Ads](privacy-policy.md#ads). Following an advertisement can take you to
 another provider's service, where that provider's terms apply.
 
 ## 09 · Privacy and deletion
@@ -164,8 +179,10 @@ these terms is not blanket consent to every kind of data processing.
 In the leaderboard, stopping sharing prevents new sharing; it does not by
 itself delete previously shared records. Use the separate data-deletion
 option when you want to request deletion. Deletion of an anonymous identity
-or local credentials can affect future access and recovery. Contact us if the
-in-game route is unavailable.
+or local credentials can affect future access and recovery. The Coin wallet
+is a separate account; you delete it with **DELETE MY WALLET** (CÜZDANIMI SİL)
+in the settings, and your leaderboard record is not affected. Contact us if
+the in-game route is unavailable.
 
 ## 10 · Updates and availability
 
