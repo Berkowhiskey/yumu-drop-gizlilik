@@ -217,7 +217,7 @@ including in the United States.
 | Auth audit records (including IP addresses) | Not written to the project database. Kept only in the provider's log system; one hour. |
 | Google link (Google account ID, email address, name, profile picture link) | Until the wallet account is deleted or the Google account is handed over to another wallet. On hand-over, this information is removed from the previous wallet account. |
 | Ad data | Under Google's own retention rules ([Google Privacy Policy](https://policies.google.com/privacy)). |
-| Database backups | The provider makes no automatic database backups, and no separate backups are made. |
+| Database backups | The provider makes no automatic backups. Once a week, a backup is taken on the developer's own computer, on an encrypted disk; backups are kept for 4 weeks and then deleted. Deleted records therefore leave the backups within 4 weeks at the latest. Backups are used only to bring the service back after data loss and are not shared with anyone. |
 | Deletion and support requests (email) | The email is deleted once the request is resolved. The date, Yumu number and outcome of the request are kept as a record. |
 
 Because no real money is involved, Coin movements are not kept as

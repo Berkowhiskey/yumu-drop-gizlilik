@@ -204,7 +204,7 @@ verilerinin ABD dahil yurt dışında işlenmesini açıklar.
 | Auth denetim kayıtları (IP adresi dahil) | Projenin veritabanına yazılmaz. Yalnızca sağlayıcının günlük sisteminde tutulur; 1 saat. |
 | Google bağlantısı (Google hesap numarası, e-posta adresi, ad, profil fotoğrafı bağlantısı) | Cüzdan hesabı silinene veya Google hesabı başka bir cüzdana devredilene kadar. Devirde bu bilgiler önceki cüzdan hesabından silinir. |
 | Reklam verileri | Google'ın kendi saklama kurallarına göre ([Google Gizlilik Politikası](https://policies.google.com/privacy)). |
-| Veritabanı yedekleri | Sağlayıcının otomatik veritabanı yedeği bulunmaz ve ayrıca yedek alınmaz. |
+| Veritabanı yedekleri | Sağlayıcının otomatik yedeği yoktur. Haftada bir, geliştiricinin kendi bilgisayarında, şifrelenmiş bir diskte yedek alınır; yedekler 4 hafta saklanır, sonra silinir. Silinen kayıtlar bu yüzden yedeklerden en geç 4 hafta içinde çıkar. Yedekler yalnızca veri kaybından sonra hizmeti geri getirmek için kullanılır ve kimseyle paylaşılmaz. |
 | Silme ve destek başvuruları (e-posta) | Başvuru sonuçlandıktan sonra e-posta silinir. Başvurunun tarihi, Yumu numarası ve sonucu kayıt amacıyla saklanır. |
 
 Gerçek para kullanılmadığı için Coin hareketleri mali kayıt olarak
