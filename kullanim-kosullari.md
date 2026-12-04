@@ -2,18 +2,19 @@
 
 [English](terms-of-service.md) · [Gizlilik politikası](gizlilik-politikasi.md)
 
-Son güncelleme: 28 Kasım 2026
+Son güncelleme: 4 Aralık 2026
 
 Yumu Drop'u oynama, çevrimiçi özellikleri kullanma ve dijital içeriklere
 erişme koşulları.
 
 > **Kısaca.** Yumu Drop, YEETS! Games tarafından sunulur ve 13 yaş ve üzeri
-> oyunculara yöneliktir. Dünya sıralamasına katılmak isteğe bağlıdır. Sanal
-> ürünler ve Coin yalnızca oyun içinde kullanılır.
+> oyunculara yöneliktir. Dünya sıralaması ve Coin cüzdanı isteğe bağlıdır.
+> Sanal ürünler ve Coin yalnızca oyun içinde kullanılır.
 >
-> Gerçek parayla satın alma planlanmaktadır; bu belge hazırlanırken incelenen
-> sürümde henüz açık değildir. Aşağıdaki satın alma ve reklam koşulları,
-> ilgili özellikler kullanıma açıldığında uygulanır. Önizleme veya "yakında"
+> Oyun reklam içerir; ödüllü reklamlar isteğe bağlıdır. Coin oynayarak
+> kazanılan bir oyun içi puandır: gerçek parayla alınamaz ve parasal değeri
+> yoktur. Bu sürümde gerçek parayla satın alma yoktur; aşağıdaki satın alma
+> koşulları bu özellik eklendiğinde uygulanır. Önizleme veya "yakında"
 > etiketi bir satın alma değildir.
 >
 > Bu özet, aşağıdaki koşulların tamamının yerine geçmez.
@@ -68,9 +69,11 @@ açıklandığı şekilde uygun skorlarınız ve herkese açık oyun profiliniz
 paylaşılabilir. E-posta adresinizi yayımlamanız gerekmez.
 
 Yeni skorlar, kural veya sezon değişiklikleri ve geçersiz kayıtların
-düzeltilmesi sıralamayı değiştirebilir. Skorların oynanışın tamamına göre
-doğrulandığı garanti edilmez. Sıra veya skor size para, ödül ya da belirli
-bir sırayı koruma hakkı vermez. Ödüllü bir yarışma düzenlenirse ayrıca
+düzeltilmesi sıralamayı değiştirebilir. Dünya sıralaması doğrulanmamış bir
+sıralamadır: sunucu oynanışı yeniden yürütmez ve skorların oynanışa uygun
+olduğu garanti edilmez. Bir sezon kapandığında o sezonun sıralama kayıtları
+30 gün içinde silinir. Sıra veya skor size para, ödül ya da belirli bir
+sırayı koruma hakkı vermez. Ödüllü bir yarışma düzenlenirse ayrıca
 yayımlanan kurallara tabi olur.
 
 ## 05 · Profil ve kayıtlar
@@ -83,8 +86,11 @@ saklanan anonim kimlikler kullanabilir.
 Oyunu kaldırmak, uygulama verilerini temizlemek, cihazınızı veya anonim
 erişim bilgilerinizi kaybetmek ilerlemenin kurtarılmasını ya da anonim
 profile erişimi engelleyebilir. Oyun açıkça sunmadıkça bulut yedekleme,
-cihazlar arası eşitleme veya geri yükleme bulunduğunu varsaymayın. Satın
-alınmış içeriklere ilişkin kanuni haklarınız saklıdır.
+cihazlar arası eşitleme veya geri yükleme bulunduğunu varsaymayın. Coin
+cüzdanını Google hesabınıza bağladıysanız cüzdanı başka bir cihazda geri
+yükleyebilirsiniz. Google'a bağlanmamış bir cüzdan; oyunu kaldırdığınızda,
+uygulama verilerini temizlediğinizde veya cihazınızı kaybettiğinizde geri
+getirilemez. Satın alınmış içeriklere ilişkin kanuni haklarınız saklıdır.
 
 Bir avatar, görünüm veya temayı önizlemek; ona sahip olmak ve onu kullanıma
 almakla aynı şey değildir. Yalnızca hukuka uygun olarak açtığınız veya
@@ -93,17 +99,23 @@ başına kayıtlı seçiminizi değiştirmez.
 
 ## 06 · Coin ve dijital ürünler
 
-Özellik açık olduğunda Coin, uygun oyun turları ve günlük hedeflerle
-kazanılabilir veya açıkça sunulan Coin paketleriyle edinilebilir. Görünümler,
-temalar ve avatarlar Yumu Drop içinde kullanılan dijital içeriklerdir. Açılma
-yolları, gereklilikler ve Coin fiyatları oyun içinde gösterilir. Özellikler
-sürümlere göre farklılık gösterebilir.
+Coin; uygun oyun turları, ilk ders ve günlük hedeflerle kazanılan bir oyun
+içi puandır. Bu sürümde Coin gerçek parayla alınamaz; Coin paketleri
+"YAKINDA" olarak gösterilir. Görünümler, temalar ve avatarlar Yumu Drop
+içinde kullanılan dijital içeriklerdir. Açılma yolları (Coin, reklam izleme
+veya görevler), gereklilikler ve Coin fiyatları oyun içinde gösterilir.
+Özellikler sürümlere göre farklılık gösterebilir.
 
-Coin bir sanal oyun bakiyesidir; mevduat, yatırım veya ödeme aracı değildir.
-Nakde çevrilemez; sunduğumuz bir hizmet aracılığıyla para karşılığı
-bozdurulamaz, diğer oyunculara devredilemez veya oyun dışında satılamaz. Coin
-satın almak, gerçek para mülkiyeti değil, bu koşullar çerçevesinde bakiyeyi
-kullanma hakkı sağlar.
+Coin bir sanal oyun puanıdır; mevduat, yatırım veya ödeme aracı değildir.
+Parasal değeri yoktur: nakde çevrilemez, para karşılığı bozdurulamaz, diğer
+oyunculara devredilemez ve oyun dışında satılamaz.
+
+Coin cüzdanı isteğe bağlıdır ve **CÜZDANI AÇ** ile açılır. Cüzdanı
+Ayarlar'daki **CÜZDANIMI SİL** ile sildiğinizde bakiyeniz, Coin'le
+aldıklarınız ve cüzdan hesabı hemen ve geri dönüşsüz silinir. 12 ay hiç
+kullanılmayan cüzdan da silinir. Google hesabınızda başka bir cüzdan
+bulunduğunda seçmediğiniz cüzdan dondurulur ve 30 gün sonra silinir.
+Ayrıntılar [Gizlilik Politikası](gizlilik-politikasi.md)'ndadır.
 
 Gelecekteki kazanç oranlarını, hedefleri ve katalog tekliflerini
 dengeleyebiliriz. Değişikliklerde hukuk ve mevcut satın alma taahhütleri
@@ -116,9 +128,9 @@ yayımlanan sürüme aktarılacağı taahhüdünü oluşturmaz.
 
 ## 07 · Gerçek parayla satın alma ve iadeler
 
-**İncelenen sürümde gerçek parayla ödeme henüz açık değildir.** Satın alma
-kullanıma açıldığında Coin paketleri veya belirli dijital ürünler sunulabilir.
-Bu koşulları kabul etmek için satın alma yapmanız gerekmez.
+**Bu sürümde gerçek parayla ödeme yoktur.** Satın alma eklendiğinde Coin
+paketleri veya belirli dijital ürünler sunulabilir; bu koşullar ondan önce
+güncellenir. Bu koşulları kabul etmek için satın alma yapmanız gerekmez.
 
 Satın almayı onaylamadan önce yetkili ödeme ekranındaki ürünü, miktarı,
 toplam fiyatı, para birimini ve vergileri kontrol edin. İşlemde ödeme
@@ -147,10 +159,10 @@ geçin.
 
 ## 08 · Reklamlar ve ödüller
 
-Kullandığınız sürümde reklamlar açık olduğunda, oyun belirtilen noktalarda
-reklam gösterebilir. İsteğe bağlı ödüllü tekliflerde ek can veya bir ürünü
-açmaya yönelik ilerleme sunulabilir. Ödül ve gereklilikleri, teklifi
-seçmenizden önce açıklanır.
+Oyun, Google AdMob aracılığıyla reklam gösterir: birkaç turda bir tur
+bittiğinde ve sizin seçtiğiniz ödüllü reklamlarda. Ödüllü reklamlar isteğe
+bağlıdır; ek can veya bir ürünü açmaya yönelik ilerleme sunar. Ödül ve
+gereklilikleri, teklifi seçmenizden önce açıklanır.
 
 Ödül, gerekli tamamlama doğrulandıktan sonra verilir. Reklam bulunabilirliği
 bölgeye, bağlantıya ve sağlayıcıya göre değişebilir. Reklamı başlatmak,
@@ -159,7 +171,8 @@ doğrulaması değildir. Teklifi tamamladığınız hâlde ödül gelmediyse des
 iletişime geçin.
 
 Reklam gizlilik tercihleri ve hukuken gerekli onaylar bu koşullardan ayrı ele
-alınır. Bir reklama gitmeniz sizi başka bir sağlayıcının hizmetine
+alınır: Ayarlar → **REKLAM TERCİHLERİ** ve
+[Gizlilik Politikası → Reklamlar](gizlilik-politikasi.md#reklamlar). Bir reklama gitmeniz sizi başka bir sağlayıcının hizmetine
 yönlendirebilir; orada ilgili sağlayıcının koşulları uygulanır.
 
 ## 09 · Gizlilik ve veri silme
@@ -172,8 +185,9 @@ kabul etmek, her türlü veri işleme faaliyetine topluca onay vermek değildir.
 Sıralamada paylaşımı durdurmak yeni paylaşımları engeller; önceden paylaşılan
 kayıtları kendiliğinden silmez. Silme talebiniz için ayrı veri silme
 seçeneğini kullanın. Anonim kimliğin veya yerel erişim bilgilerinin silinmesi
-sonraki erişimi ve kurtarmayı etkileyebilir. Oyun içi yöntem kullanılamıyorsa
-bize ulaşın.
+sonraki erişimi ve kurtarmayı etkileyebilir. Coin cüzdanı ayrı bir hesaptır;
+onu Ayarlar → **CÜZDANIMI SİL** ile silersiniz, sıralama kaydınız bundan
+etkilenmez. Oyun içi yöntem kullanılamıyorsa bize ulaşın.
 
 ## 10 · Güncellemeler ve erişim
 

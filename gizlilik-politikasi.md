@@ -2,35 +2,74 @@
 
 [English](privacy-policy.md) · [Kullanım koşulları](kullanim-kosullari.md) · [Verilerini silme](#silme)
 
-Son güncelleme: 13 Kasım 2026
+Son güncelleme: 4 Aralık 2026
 
 Yumu Drop, **YEETS! Games** markasıyla geliştirilir. Gizlilik ve veri silme
 başvuruları için [yeetsgames45@gmail.com](mailto:yeetsgames45@gmail.com)
 adresine ulaşabilirsin.
 
-> Kapalı test sürümü. Veri sorumlusunun tam hukuki kimliği, KVKK kapsamındaki
-> işleme şartları ve yurt dışı aktarım mekanizması ile hedef yaş grubu üretim
-> yayını öncesinde doğrulanıp iki dilde bu metne işlenecektir.
+**Veri sorumlusu: BERK İÇLİ (YEETS! Games markasıyla).**
 
 ## Kısaca
 
-Yumu Drop'u internet bağlantısı ve hesap olmadan oynayabilirsin. Tester
-sıralamasına katılmak isteğe bağlıdır. **KATIL** seçeneğini kullandığında
-oyun senin için anonim bir hesap oluşturur ve skorun yurt dışındaki bir
-sunucuda saklanır. Oyunda reklam veya analitik bulunmaz ve verilerini
-satmayız.
+- Yumu Drop'u hesap açmadan oynayabilirsin. Oyun 13 yaş ve üstü içindir.
+- Oyunda Google'ın AdMob hizmetiyle **reklam** gösterilir. Google reklam
+  için cihazının reklam kimliğini, IP adresini ve uygulamayı nasıl
+  kullandığına dair bilgileri işler ([Reklamlar](#reklamlar)).
+- **Çevrimiçi sıralama** isteğe bağlıdır. **KATIL** dediğinde oyun senin için
+  anonim bir hesap açar ve skorun yurt dışındaki bir sunucuda saklanır.
+- **Coin cüzdanı** isteğe bağlıdır. **CÜZDANI AÇ** dediğinde ayrı bir anonim
+  hesap açılır; Coin'lerin ve Coin'le aldıkların aynı sunucuda saklanır.
+  Cüzdanı Google hesabına bağlamak da isteğe bağlıdır.
+- Verilerini satmayız. Oyunda kendi analitik aracımız yoktur.
 
 ## Cihazında kalan bilgiler
 
-Ayarların, görev ve kariyer ilerlemen, seçtiğin görünüm ve tema ile cihazdaki
+Ayarların, görev ve kariyer ilerlemen, seçtiğin görünüm, tema ve sahip olduğun profil avatarları ile cihazdaki
 **en iyi 10 turun** ayrıntıları (puan, cihaz tarihi, görünüm, aşama ve en iyi
 seri) yerel olarak saklanır. Çevrimiçi sıralama bu geçmiş listeyi göndermez.
 Katılırsan yenileme anahtarın, takma ad seçimin ve gönderilmeyi bekleyen en
-iyi skor da cihazında saklanır. Uygulamayı kaldırmak veya verilerini
-temizlemek yerel kayıtları kaldırır. Sunucudaki hesap için [silme adımlarını
-izle](#silme).
+iyi skor da cihazında saklanır. Cüzdan açtıysan cüzdan hesabının oturum
+anahtarı ve henüz gönderilmemiş turların kaydı da cihazında tutulur.
+Reklam izleyerek açtığın ürünlerin ilerlemesi ve reklam tercihin de
+cihazındadır. Uygulamayı kaldırmak veya verilerini temizlemek yerel
+kayıtları kaldırır. Sunucudaki hesaplar için [silme adımlarını izle](#silme).
 
-## Tester sıralamasına katıldığında
+<a id="reklamlar"></a>
+
+## Reklamlar
+
+Oyunda Google'ın AdMob hizmetiyle reklam gösterilir: birkaç turda bir tur
+sonunda, istersen **BİR CAN DAHA?** ile devam etmek için ve bazı görünümleri
+açmak için kendi seçtiğin **REKLAM İZLE** ile.
+
+- AdMob reklam göstermek, reklamları ölçmek ve dolandırıcılığı önlemek için
+  şunları toplar ve Google ile paylaşır: cihazının reklam kimliği ve
+  uygulama grubu kimliği (app set ID); IP adresi (yaklaşık konumu tahmin
+  etmek için kullanılabilir); uygulamadaki etkileşimler (açılış, dokunma,
+  video izleme); çökme ve performans bilgileri. Oyun konum izni istemez.
+- Google bu verileri kendi politikalarına göre işler:
+  [Google Gizlilik Politikası](https://policies.google.com/privacy) ve
+  [Google'ın, hizmetlerini kullanan uygulamalardaki bilgileri nasıl kullandığı](https://policies.google.com/technologies/partner-sites?hl=tr).
+  Bu verileri biz görmeyiz; Google'dan yalnızca toplu reklam raporları
+  alırız.
+- Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de oyun ilk reklamdan
+  önce Google'ın rıza formuyla iznini sorar. Tercihini Ayarlar'daki
+  **REKLAM TERCİHLERİ** ile değiştirebilirsin.
+- Reklam kimliğini Android ayarlarından sıfırlayabilir veya silebilirsin.
+- Reklamlar en fazla "Genç (T)" içerik derecesindedir. Oyun çocuklara
+  yönelik bir uygulama olarak işaretlenmez.
+
+Google'ın formunun çıkmadığı ülkelerde (Türkiye dahil) menüye ilk
+geldiğinde oyunun **REKLAM İZNİ** sayfası kişiselleştirilmiş reklam için
+açık rızanı sorar. **İZİN VER** ve **İZİN VERME** eşit seçeneklerdir;
+yanıt vermediğinde, geri döndüğünde veya izin vermediğinde reklamlar
+kişiselleştirilmez. İzin vermesen de oynayabilirsin. Tercihini
+Ayarlar → **REKLAM TERCİHLERİ**'nden değiştirebilir veya geri alabilirsin.
+Kişiselleştirilmemiş reklamda da Google IP adresini, cihaz kimliklerini
+ve tanılama bilgilerini işler; bu seçenek veri aktarımını tamamen durdurmaz.
+
+## Çevrimiçi sıralamaya katıldığında
 
 **REKORLAR** ekranının dünya simgeli sekmesinde **KATIL** seçeneğine
 dokunduğunda oyun HTTPS üzerinden Supabase'e bağlanır. Hesap rastgele oluşturulan benzersiz bir kimlikle tanınır. Hesabı
@@ -46,81 +85,189 @@ konum istenmez. Takma ad oyun içindeki hazır kelime listelerinden seçilir.
   yazılmaz.
 - Sunucu hesap başına en iyi Arcade skorunu, skorun ulaşıldığı ve son
   gönderildiği zamanları, tur kimliğini, sezonu, Yumu numarasını ve takma
-  adın liste seçimlerini saklar. Skor
+  adın liste seçimlerini ve kullandığın profil avatarının numarasını saklar.
+  Sahiplik listen ve yalnızca önizlediğin avatarlar gönderilmez. Skor
   gönderimi ve sıralama erişimi oturumla ilişkilendirilir.
-- Sıralamaya katılan diğer oyunculara takma ad, Yumu numarası, puan, sıra ve
+- Sıralamaya katılan diğer oyunculara takma ad, Yumu numarası, seçili avatarın, puan, sıra ve
   skorun UTC günü sunulabilir. Hesap kimliği, oturum anahtarları ve IP adresi
   sıralama listesine verilmez. Liste, ilk 10 oyuncuyu ve oyuncunun kendi
   sıralama grubundaki en çok 10 oyuncuyu gösterebilir.
 
-**PAYLAŞIMI DURDUR** yeni skor gönderimini kapatır. Mevcut hesabı ve
+**PAYLAŞIMI DURDUR** yeni skor ve profil (ad/avatar) gönderimini kapatır. Mevcut hesabı ve
 sıralama satırını silmek için **VERİLERİMİ SİL** seçeneğini kullan.
+
+## Coin cüzdanı
+
+Coin oyun içi bir puandır: oynayarak kazanılır, görünüm ve tema almak için
+harcanır. Gerçek parayla satın alınamaz ve parasal değeri yoktur.
+
+Cüzdan isteğe bağlıdır ve yalnızca **CÜZDANI AÇ** dediğinde açılır. Bunun
+için sıralamadan ayrı, anonim bir hesap oluşturulur; ad, e-posta veya telefon
+istenmez.
+
+- Cüzdan açıkken oyun her uygun turun inişlerini (sırası, zamanı, kusursuz
+  iniş, halka ve kurtarma bilgisi), günlük hedef sayaçlarını ve Coin
+  harcamalarını sunucuya gönderir. Sunucu bakiyeni, Coin hareketlerini,
+  Coin'le aldığın ürünleri, günlük hedeflerini ve cüzdanı son kullandığın
+  günü saklar.
+- Bu bilgileri Coin'i doğru hesaplamak, güvenle saklamak ve kötüye kullanımı
+  önlemek (örneğin günlük kazanç sınırı) için işleriz. Diğer oyunculara
+  gösterilmez ve reklam için kullanılmaz.
+- Sıralamada olduğu gibi Supabase, oturum sırasında IP adresini ve
+  istemcinin teknik bilgisini işleyebilir.
+- İnternet yokken oynadığın turlar cihazında bekler ve bağlantı gelince
+  gönderilir.
+- Sıralamaya katılmak cüzdan açmak sayılmaz; cüzdanı silmek sıralama
+  hesabını silmez.
+
+## Cüzdanını Google hesabına bağladığında
+
+Cüzdanını Google hesabına bağlamak isteğe bağlıdır; oyunu bağlamadan da
+oynayabilirsin. Bağlarsan telefonunu değiştirdiğinde veya oyunu yeniden
+kurduğunda cüzdanını geri getirebilirsin. Bağlamazsan cüzdan yalnızca bu
+cihazdaki hesaba bağlıdır.
+
+- Google'a tarayıcında, Google'ın kendi sayfasında giriş yaparsın. Oyun
+  Google parolanı görmez ve Google'a oyundaki verilerini göndermez.
+- Giriş sırasında Google, hizmet sağlayıcımız Supabase'e Google hesap
+  numaranı, e-posta adresini, adını ve profil fotoğrafının bağlantısını
+  iletir. Bu bilgiler cüzdanınla aynı sunucuda, Supabase'in kimlik
+  sisteminde saklanır. Cihazında yalnızca oturum anahtarı ve hesap numarası
+  tutulur.
+- Bu bilgileri cüzdanını başka bir cihazda yeniden bulmak ve hesabını
+  yönetmek için işleriz. Oyunda gösterilmez, sıralamaya eklenmez ve diğer
+  oyunculara verilmez; sana e-posta göndermek veya reklam için kullanılmaz.
+  Sıralama hesabın ayrıdır; bağlamak onu değiştirmez.
+- Her cihazdaki oturum için Supabase, sıralamada olduğu gibi IP adresini ve
+  istemcinin teknik bilgisini işleyebilir.
+
+Google hesabında zaten başka bir cüzdan varsa oyun iki cüzdanın bakiyesini
+gösterir ve hangisini kullanacağını sana sorar. Bakiyeler birleştirilmez.
+Seçmediğin cüzdan hemen silinmez, dondurulur: kullanılamaz, başka bir
+hesaba geçmez ve 30 gün sonra silinir. Bu cihazdaki cüzdanı seçersen Google
+hesap bilgilerin ve e-posta adresin öteki cüzdandan silinir. Vazgeçersen
+cüzdanlarda hiçbir şey değişmez.
+
+Google'dan çıktığında yalnızca o cihazdaki oturum kapanır. Cüzdan Google
+hesabına bağlı kalır; böylece onu daha sonra geri getirebilirsin. Google
+hesabından bu bağlantıya verdiğin izni de kaldırabilirsin; bu, sunucudaki
+bilgileri silmez. Silmek için [aşağıdaki adımları](#silme) izle.
 
 ## İşleme amaçları ve yurt dışı aktarım
 
-Veriler sıralama hizmetini sunmak, oturumu yönetmek, hizmeti kötüye kullanıma
-karşı korumak ve veri taleplerini yanıtlamak için işlenir. Katıldıktan sonra
-bu veriler, oyunun gönderdiği ağ istekleriyle toplanır. Destek başvurusunda
+Veriler; seçtiğin hizmetleri (sıralama, Coin cüzdanı, Google bağlama)
+sunmak, oturumu yönetmek, hizmeti kötüye kullanıma karşı korumak, reklam
+göstermek ve veri taleplerini yanıtlamak için işlenir. Destek başvurusunda
 ilettiğin bilgiler e-postayla alınır ve başvurunu değerlendirmek ve
 sonucunu bildirmek için kullanılır.
 
-Sıralama için hizmet sağlayıcımız Supabase Inc.'dir. Projenin veritabanı
-İsveç'in Stockholm bölgesindedir. Türkiye'den bu hizmete gönderilen
-sıralama ve oturum bilgileri yurt dışında işlenir. Bu aktarım yalnızca
-tester sıralamasına katılmayı seçtiğinde ve bu bilgilendirmeye
-ulaşabileceğin bir noktadan sonra gerçekleşir. KVKK madde 5 ve madde 9
-kapsamındaki hukuki nitelendirme, üretim yayını öncesinde uzman görüşüyle
-kesinleştirilip bu metne işlenecektir.
+Hizmet sağlayıcılarımız:
+
+- **Supabase Inc.:** sıralama, Coin cüzdanı ve Google bağlantısı.
+  Veritabanı İsveç'in Stockholm bölgesindedir.
+- **Google (AdMob):** reklamlar. Google verileri ABD dahil başka ülkelerde de
+  işleyebilir.
+
+Türkiye'den bu hizmetlere giden veriler yurt dışında işlenir. Sıralama ve
+cüzdan verileri yalnızca **KATIL** veya **CÜZDANI AÇ** dediğinde, reklam
+verileri ise reklam hizmeti kullanılırken gönderilebilir.
+
+Türkiye'deki işleme şartları bakımından:
+
+- Seçtiğin sıralama, cüzdan ve Google bağlama hizmetini kurmak ve sunmak
+  için gerekli bilgiler, sözleşmenin kurulması veya ifası kapsamında
+  işlenir (KVKK m. 5/2-c).
+- Hizmet güvenliği, kötüye kullanımın önlenmesi, günlükler ve
+  kişiselleştirilmemiş reklamların gösterilmesi, ölçülmesi ve güvenliği
+  için, temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaat
+  şartı esas alınır (m. 5/2-f). Kişiselleştirilmemiş reklama ilişkin
+  işlemler açık rızaya dayanmaz; Google'ın kendi politikaları da geçerlidir.
+- Kişiselleştirilmiş reklam, açık rızana dayanır (m. 5/1). Google'ın
+  formunun çıkmadığı yerde rıza **REKLAM İZNİ**'nde verilir ve
+  Ayarlar → **REKLAM TERCİHLERİ**'nden geri alınabilir; formun çıktığı
+  yerde o formdaki tercihler geçerlidir.
+
+Sıralama ve cüzdan ekranları, İsveç'te saklama bilgisini **KATIL** ve
+**CÜZDANI AÇ** öncesinde gösterir; bu düğmelerle aktarıma onay verirsin.
+Google'ın formunun çıkmadığı yerde **REKLAM İZNİ** de kişiselleştirme
+verilerinin ABD dahil yurt dışında işlenmesini açıklar.
 
 ## Saklama süreleri
 
 | Kayıt | Saklama ve silme |
 | --- | --- |
-| Aktif hesap, skor ve takma ad | Başarılı hesap silme işlemine veya sezon sonu temizliğine kadar. Test sezonu kapatıldıktan sonra bu kayıtlar en geç 30 gün içinde silinir. |
-| Oturum, yenileme anahtarları ve oturuma bağlı IP / istemci bilgileri | Hesaba bağlıdır ve hesap silinene kadar kalabilir. Hesabın silinmesi ilişkili oturum kayıtlarını da kapsar. |
+| Sıralama hesabı, skor ve takma ad | Hesap silinene veya sezon kapanana kadar. Sezon kapandıktan sonra bu kayıtlar en geç 30 gün içinde silinir. |
+| Coin cüzdanı: bakiye, Coin hareketleri, Coin'le alınan ürünler, tur ve günlük hedef kayıtları | Cüzdanı silene kadar. 12 ay boyunca hiç kullanılmayan cüzdan, hesabıyla birlikte silinir. |
+| Google çakışmasında dondurulan cüzdan | 30 gün; sonra hesabıyla birlikte silinir. |
+| Oturum, yenileme anahtarları ve oturuma bağlı IP / istemci bilgileri (iki hesap için de) | Hesaba bağlıdır ve hesap silinene kadar kalabilir. Hesabın silinmesi ilişkili oturum kayıtlarını da kapsar. |
 | API istek günlükleri (IP adresi dahil) | 1 gün. |
 | Auth denetim kayıtları (IP adresi dahil) | Projenin veritabanına yazılmaz. Yalnızca sağlayıcının günlük sisteminde tutulur; 1 saat. |
+| Google bağlantısı (Google hesap numarası, e-posta adresi, ad, profil fotoğrafı bağlantısı) | Cüzdan hesabı silinene veya Google hesabı başka bir cüzdana devredilene kadar. Devirde bu bilgiler önceki cüzdan hesabından silinir. |
+| Reklam verileri | Google'ın kendi saklama kurallarına göre ([Google Gizlilik Politikası](https://policies.google.com/privacy)). |
 | Veritabanı yedekleri | Sağlayıcının otomatik veritabanı yedeği bulunmaz ve ayrıca yedek alınmaz. |
 | Silme ve destek başvuruları (e-posta) | Başvuru sonuçlandıktan sonra e-posta silinir. Başvurunun tarihi, Yumu numarası ve sonucu kayıt amacıyla saklanır. |
 
-Plan veya sağlayıcı değişirse yukarıdaki süreler değişebilir; bu durumda
-politika, değişiklik uygulanmadan önce güncellenir.
+Gerçek para kullanılmadığı için Coin hareketleri mali kayıt olarak
+saklanmaz. Plan veya sağlayıcı değişirse yukarıdaki süreler değişebilir; bu
+durumda politika, değişiklik uygulanmadan önce güncellenir.
 
 <a id="silme"></a>
 
 ## Verilerini silme
 
-**Oyunda:** **REKORLAR** ekranının dünya simgeli sekmesinde **VERİLERİMİ
+**Sıralama hesabı, oyunda:** **REKORLAR** ekranının dünya simgeli sekmesinde **VERİLERİMİ
 SİL** seçeneğine dokun ve ikinci dokunuşla onayla. İşlem başarılı olursa anonim hesabın ve ilişkili
-aktif skor, takma ad ve oturum kayıtların silinir. Yerel rekorlarını ve
-ayarlarını kaldırmak için uygulama verilerini temizleyebilir veya oyunu
-kaldırabilirsin.
+aktif skor, takma ad ve oturum kayıtların silinir.
+
+**Coin cüzdanı, oyunda:** Ayarlar'da **CÜZDANIMI SİL** seçeneğine dokun ve
+**EMİN MİSİN? SİL** ile onayla. Cüzdanın, Coin'lerin, Coin'le aldıkların,
+tur kayıtların ve cüzdan hesabın (varsa Google bağlantısıyla birlikte) hemen
+ve kalıcı olarak silinir. Bu işlem geri alınamaz; sıralama hesabın ve
+rekorların kalır.
+
+Yerel rekorlarını ve ayarlarını kaldırmak için uygulama verilerini
+temizleyebilir veya oyunu kaldırabilirsin.
 
 **Oyun dışında:** [Yumu Drop veri silme başvurusu gönder](mailto:yeetsgames45@gmail.com?subject=Yumu%20Drop%20veri%20silme).
-Başvuruda Yumu numaranı yaz. Yumu numarası, takma ad ve skor diğer
-oyuncuların da görebildiği bilgilerdir ve tek başına hesap sahipliğini
-kanıtlamaz. Bu nedenle başvuru şu kurala göre değerlendirilir:
+Başvurunun sonucu sana e-postayla bildirilir. E-postayla oturum anahtarı
+veya parola gönderme.
 
-- Hesap, başvuru tarihinden önceki **7 gün** içinde sunucuya hiç
-  bağlanmamışsa artık hiçbir cihazda kullanılmadığı kabul edilir. Hesap ve
-  ilişkili skor, takma ad ve oturum kayıtları başvurudan itibaren en geç
-  30 gün içinde silinir.
-- Hesap son 7 gün içinde bağlanmışsa hâlâ bir cihazda kullanılıyordur. Bu
-  durumda silme, o cihazdaki oyunda **VERİLERİMİ SİL** ile yapılmalıdır;
-  hesap başvuru üzerine silinmez. Cihazına artık erişemiyorsan bize yaz;
-  durumunu birlikte değerlendirip başka bir doğrulama yolu arayalım.
-
-Başvurunun sonucu sana e-postayla bildirilir. Skor göndermemiş hesapların
-Yumu numarası yoktur; bu hesaplar sezon sonu temizliğinde silinir.
-E-postayla oturum anahtarı veya parola gönderme.
+- **Sıralama hesabı:** başvuruda Yumu numaranı yaz. Yumu numarası, takma ad
+  ve skor diğer oyuncuların da görebildiği bilgilerdir ve tek başına hesap
+  sahipliğini kanıtlamaz. Bu nedenle başvuru şu kurala göre değerlendirilir:
+  - Hesap, başvuru tarihinden önceki **7 gün** içinde sunucuya hiç
+    bağlanmamışsa artık hiçbir cihazda kullanılmadığı kabul edilir. Hesap ve
+    ilişkili skor, takma ad ve oturum kayıtları başvurudan itibaren en geç
+    30 gün içinde silinir.
+  - Hesap son 7 gün içinde bağlanmışsa hâlâ bir cihazda kullanılıyordur. Bu
+    durumda silme, o cihazdaki oyunda **VERİLERİMİ SİL** ile yapılmalıdır;
+    hesap başvuru üzerine silinmez. Cihazına artık erişemiyorsan bize yaz;
+    durumunu birlikte değerlendirip başka bir doğrulama yolu arayalım.
+  - Skor göndermemiş hesapların Yumu numarası yoktur; bu hesaplar sezon
+    sonu temizliğinde silinir.
+- **Google'a bağlı Coin cüzdanı:** başvuruyu cüzdana bağlı Google hesabının
+  e-posta adresinden gönder. Bu adres sahipliğin kanıtıdır; cüzdan ve hesabı
+  en geç 30 gün içinde silinir.
+- **Google'a bağlı olmayan Coin cüzdanı:** sahipliği oyun dışından
+  kanıtlanamaz. Cüzdanı oyundan silebilirsin; cihazına erişemiyorsan cüzdan
+  12 ay kullanılmadığında kendiliğinden silinir.
+- **Reklam verileri:** reklam kimliğini Android ayarlarından sıfırlayabilir
+  veya silebilirsin. Google'ın tuttuğu veriler için
+  [Google'ın gizlilik araçlarını](https://myaccount.google.com/data-and-privacy) kullanabilirsin.
 
 ## Çocuklar ve ebeveynler
 
-Oyunda reklam, analitik, sohbet veya serbest metin alanı bulunmaz.
-Çevrimiçi sıralama isteğe bağlıdır, anonim hesap kullanır ve gerçek ad,
-e-posta, telefon veya konum istemez. Ebeveynler veya yasal temsilciler
-gizlilik sorularını ve silme başvurularını yukarıdaki iletişim adresine
-iletebilir.
+Yumu Drop 13 yaş ve üstündeki oyuncular içindir ve çocuklara yönelik bir
+uygulama olarak işaretlenmez. Oyunda sohbet veya serbest metin alanı
+yoktur; takma adlar hazır listelerden seçilir. Sıralama ve cüzdan isteğe
+bağlıdır, anonim hesap kullanır ve gerçek ad, e-posta, telefon veya konum
+istemez. Ebeveynler veya yasal temsilciler gizlilik sorularını ve silme
+başvurularını yukarıdaki iletişim adresine iletebilir.
+
+Oyun yaşını veya doğum tarihini sormaz. Google'ın formunun çıkmadığı
+ülkelerde kişiselleştirme yalnızca **İZİN VER** yanıtıyla açılır; izin
+yoksa kişiselleştirilmemiş reklamlar gösterilir. Formun çıktığı ülkelerde
+Google'ın formundaki tercihler geçerlidir.
 
 ## Hakların ve başvuru yolların
 
