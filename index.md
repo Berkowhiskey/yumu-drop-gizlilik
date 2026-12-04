@@ -13,4 +13,10 @@ The English deletion section explains how requests are handled.
 
 İletişim / Contact: [yeetsgames45@gmail.com](mailto:yeetsgames45@gmail.com)
 
-Kapalı test sürümü / Closed test version
+4 Aralık 2026: Oyun reklam içerir. Çevrimiçi sıralama, Coin cüzdanı ve
+cüzdanın Google'a bağlanması isteğe bağlıdır. Cüzdan Ayarlar'dan
+silinebilir.
+
+4 December 2026: The game contains ads. The online leaderboard, the Coin
+wallet and linking the wallet to Google are optional. The wallet can be
+deleted in the settings.
