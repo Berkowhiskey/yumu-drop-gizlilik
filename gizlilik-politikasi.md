@@ -2,7 +2,7 @@
 
 [English](privacy-policy.md) · [Kullanım koşulları](kullanim-kosullari.md) · [Verilerini silme](#silme)
 
-Son güncelleme: 4 Aralık 2026
+Son güncelleme: 9 Aralık 2026
 
 Yumu Drop, **YEETS! Games** markasıyla geliştirilir. Gizlilik ve veri silme
 başvuruları için [yeetsgames45@gmail.com](mailto:yeetsgames45@gmail.com)
@@ -31,7 +31,8 @@ seri) yerel olarak saklanır. Çevrimiçi sıralama bu geçmiş listeyi gönderm
 Katılırsan yenileme anahtarın, takma ad seçimin ve gönderilmeyi bekleyen en
 iyi skor da cihazında saklanır. Cüzdan açtıysan cüzdan hesabının oturum
 anahtarı ve henüz gönderilmemiş turların kaydı da cihazında tutulur.
-Reklam izleyerek açtığın ürünlerin ilerlemesi ve reklam tercihin de
+Reklam izleyerek açtığın ürünlerin ilerlemesi, reklam tercihin, sunucumuzdan
+son okunan reklam ayarları ve o gün tur sonunda kaç reklam gösterildiği de
 cihazındadır. Uygulamayı kaldırmak veya verilerini temizlemek yerel
 kayıtları kaldırır. Sunucudaki hesaplar için [silme adımlarını izle](#silme).
 
@@ -59,6 +60,11 @@ açmak için kendi seçtiğin **REKLAM İZLE** ile.
 - Reklam kimliğini Android ayarlarından sıfırlayabilir veya silebilirsin.
 - Reklamlar en fazla "Genç (T)" içerik derecesindedir. Oyun çocuklara
   yönelik bir uygulama olarak işaretlenmez.
+- Oyun, reklamların açık olup olmadığını ve tur sonundaki reklamların
+  sıklığını açılışta ve oyun açıkken en fazla yarım saatte bir sunucumuzdan
+  (Supabase, İsveç) okur. Bu okumada senden hiçbir bilgi gönderilmez. Her
+  bağlantıda olduğu gibi sunucu IP adresini görür ve API istek günlüklerinde
+  1 gün tutar.
 
 Google'ın formunun çıkmadığı ülkelerde (Türkiye dahil) menüye ilk
 geldiğinde oyunun **REKLAM İZNİ** sayfası kişiselleştirilmiş reklam için
@@ -163,14 +169,16 @@ sonucunu bildirmek için kullanılır.
 
 Hizmet sağlayıcılarımız:
 
-- **Supabase Inc.:** sıralama, Coin cüzdanı ve Google bağlantısı.
+- **Supabase Inc.:** sıralama, Coin cüzdanı, Google bağlantısı ve reklam
+  ayarları.
   Veritabanı İsveç'in Stockholm bölgesindedir.
 - **Google (AdMob):** reklamlar. Google verileri ABD dahil başka ülkelerde de
   işleyebilir.
 
 Türkiye'den bu hizmetlere giden veriler yurt dışında işlenir. Sıralama ve
 cüzdan verileri yalnızca **KATIL** veya **CÜZDANI AÇ** dediğinde, reklam
-verileri ise reklam hizmeti kullanılırken gönderilebilir.
+verileri ise reklam hizmeti kullanılırken gönderilebilir. Reklam ayarları
+okunurken sunucuya yalnızca bağlantının kendisi (IP adresi) ulaşır.
 
 Türkiye'deki işleme şartları bakımından:
 

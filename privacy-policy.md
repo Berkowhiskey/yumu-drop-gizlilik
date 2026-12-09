@@ -2,7 +2,7 @@
 
 [Türkçe](gizlilik-politikasi.md) · [Terms of service](terms-of-service.md) · [Deleting your data](#delete)
 
-Last updated: 4 December 2026
+Last updated: 9 December 2026
 
 Yumu Drop is developed under the **YEETS! Games** brand. For privacy
 questions and deletion requests, contact
@@ -35,9 +35,11 @@ not send that historical list. If you join, the game also stores your
 refresh token, nickname selection and highest score awaiting submission
 on your device. If you opened a wallet, the wallet account's session token
 and a record of runs not yet sent are kept on your device too. The
-progress of items you unlock by watching ads and your ad choice are also
-on your device. Uninstalling the game or clearing app data removes local
-records. For the server accounts, follow the [deletion steps](#delete).
+progress of items you unlock by watching ads, your ad choice, the ad
+settings last read from our server and how many end-of-run ads were shown
+today are also on your device. Uninstalling the game or clearing app data
+removes local records. For the server accounts, follow the
+[deletion steps](#delete).
 
 <a id="ads"></a>
 
@@ -65,6 +67,11 @@ with **ONE MORE LIFE?** (BİR CAN DAHA?) or to unlock some costumes.
 - You can reset or delete your advertising ID in your Android settings.
 - Ads are rated "Teen (T)" at most. The game is not marked as directed at
   children.
+- At launch, and at most every 30 minutes while the game is open, the game
+  reads from our server (Supabase, Sweden) whether ads are on and how often
+  end-of-run ads appear. Nothing about you is sent with this request. As
+  with any connection, the server sees your IP address and keeps it in its
+  API request logs for one day.
 
 In countries where Google's form is not shown (including Türkiye),
 the game's **AD CONSENT** (REKLAM İZNİ) page asks for your explicit
@@ -175,14 +182,16 @@ your request.
 
 Our service providers:
 
-- **Supabase Inc.:** leaderboard, Coin wallet and Google link. The database
-  is hosted in Stockholm, Sweden.
+- **Supabase Inc.:** leaderboard, Coin wallet, Google link and ad settings.
+  The database is hosted in Stockholm, Sweden.
 - **Google (AdMob):** ads. Google may also process data in other countries,
   including the United States.
 
 Data sent to these services from Türkiye is processed abroad. Leaderboard
 and wallet data is sent only when you select **JOIN** or **OPEN WALLET**;
-ad data may be sent while the advertising service is used.
+ad data may be sent while the advertising service is used. When the ad
+settings are read, only the connection itself (your IP address) reaches
+the server.
 
 For processing conditions under Turkish law:
 
