@@ -2,7 +2,7 @@
 
 [Türkçe](gizlilik-politikasi.md) · [Terms of service](terms-of-service.md) · [Deleting your data](#delete)
 
-Last updated: 9 December 2026
+Last updated: 11 December 2026
 
 Yumu Drop is developed under the **YEETS! Games** brand. For privacy
 questions and deletion requests, contact
@@ -18,8 +18,9 @@ questions and deletion requests, contact
   processes your device's advertising ID, your IP address and information
   about how you use the app ([Ads](#ads)).
 - The **online leaderboard** is optional. When you select **JOIN** (KATIL),
-  the game creates an anonymous account for you and your score is stored
-  on a server abroad.
+  or tick the leaderboard box at first launch, the game creates an
+  anonymous account for you and your score is stored on a server abroad
+  ([Online leaderboard](#leaderboard)).
 - The **Coin wallet** is optional. When you select **OPEN WALLET** (CÜZDANI
   AÇ), a separate anonymous account is created; your Coin and what you
   bought with Coin are stored on the same server. Linking the wallet to a
@@ -31,9 +32,13 @@ questions and deletion requests, contact
 Your settings, mission and career progress, selected costume and theme, owned profile avatars,
 and the details of your **10 best local runs** (score, device date, costume,
 stage and best combo) stay on your device. The online leaderboard does
-not send that historical list. If you join, the game also stores your
-refresh token, nickname selection and highest score awaiting submission
-on your device. If you opened a wallet, the wallet account's session token
+not send that list; when you join, only your best Arcade score is sent
+([below](#leaderboard)). If you join, the game also stores your refresh
+token, nickname selection, highest score awaiting submission and that
+run's ticket on your device. Your first-launch leaderboard answer, whether
+you have ever joined, and how many record reminders you have had and on
+which day the last one came are kept on your device too; they are not sent
+to the server. If you opened a wallet, the wallet account's session token
 and a record of runs not yet sent are kept on your device too. The
 progress of items you unlock by watching ads, your ad choice, the ad
 settings last read from our server and how many end-of-run ads were shown
@@ -73,20 +78,31 @@ with **ONE MORE LIFE?** (BİR CAN DAHA?) or to unlock some costumes.
   with any connection, the server sees your IP address and keeps it in its
   API request logs for one day.
 
-In countries where Google's form is not shown (including Türkiye),
-the game's **AD CONSENT** (REKLAM İZNİ) page asks for your explicit
-consent to personalised ads when you first reach the menu. **ALLOW**
-(İZİN VER) and **DON'T ALLOW** (İZİN VERME) are equal choices. With no
-answer, when you go back or when you do not allow, ads are not
-personalised. You can still play. You can change or withdraw your choice
-in Settings → **AD PRIVACY** (REKLAM TERCİHLERİ).
+In countries where Google's form is not shown (including Türkiye), the
+game asks for your explicit consent to personalised ads at first launch,
+on the **PERMISSIONS** (İZİNLER) page. The **PERSONALISED ADS**
+(KİŞİSELLEŞTİRİLMİŞ REKLAM) box starts empty; ads are personalised only if
+you tick it and select **CONTINUE** (DEVAM). If you leave it empty or go
+back, ads are not personalised. You can still play. You can change or
+withdraw your choice in Settings → **AD PRIVACY** (REKLAM TERCİHLERİ),
+with the equal choices **ALLOW** (İZİN VER) and **DON'T ALLOW**
+(İZİN VERME). In game versions before 0.5.2, the first question is also
+asked on a separate **AD CONSENT** (REKLAM İZNİ) page with these two equal
+choices.
 Even for non-personalised ads, Google processes IP addresses, device
 identifiers and diagnostics; this choice does not stop all data transfers.
 
+<a id="leaderboard"></a>
+
 ## When you join the online leaderboard
 
-When you tap **JOIN** (KATIL) on the globe tab of the **LEADERBOARDS**
-(REKORLAR) screen, the game connects to Supabase over HTTPS. Your account uses a randomly generated unique identifier.
+You join the leaderboard with **JOIN** (KATIL) on the globe tab of the
+**LEADERBOARDS** (REKORLAR) screen. From game version 0.5.2 there are two
+more ways: ticking the **WORLD LEADERBOARD** (DÜNYA SIRALAMASI) box on the
+first-launch **PERMISSIONS** (İZİNLER) page and selecting **CONTINUE**
+(DEVAM), and selecting **JOIN** on the reminder shown after a new record.
+The box starts empty; leaving it empty or going back means not joining.
+When you join, the game connects to Supabase over HTTPS. Your account uses a randomly generated unique identifier.
 Account creation and leaderboard participation require no real name,
 email, phone number or location. Nicknames come from built-in word lists.
 
@@ -97,7 +113,15 @@ email, phone number or location. Nicknames come from built-in word lists.
 - The game sends scores for eligible Arcade runs completed after joining,
   a random run ID, the season, the number of hits and the run duration.
   Hit count and duration are used only for range checks; they are not
-  written to the leaderboard database.
+  written to the leaderboard database. From version 0.5.2, the best Arcade
+  score on your device is also sent the moment you join, without hit count
+  or duration.
+- From version 0.5.2, the game gets a run ticket from the server at the
+  start of each eligible Arcade run and sends the score with it. The server
+  stores the ticket's random ID, the run's start time and day, and whether
+  the ticket was used, linked to your account; it caps the score by the
+  run's length. This is to prevent fake scores. Tickets are deleted after
+  7 days.
 - The server stores each account's best Arcade score, the times the score
   was achieved and last submitted, the run ID, season, Yumu number and
   nickname list selections and equipped profile avatar ID. Your ownership
@@ -110,6 +134,14 @@ email, phone number or location. Nicknames come from built-in word lists.
 
 **STOP SHARING** (PAYLAŞIMI DURDUR) stops new score and profile (name/avatar) submissions. Use
 **DELETE MY DATA** (VERİLERİMİ SİL) to remove the account and its score entry.
+
+**Record reminder (from 0.5.2):** If you did not join at first launch, the
+game asks at most once a day, after a new Arcade record, whether you want
+to join the leaderboard. Nothing is sent to the server for this question;
+how many times you were asked and the day of the last time are kept only
+on your device. From the third reminder on, you can turn the question off
+with the **DON'T ASK AGAIN** (BİR DAHA SORMA) box. Once you have joined,
+no reminder comes, even if you leave later.
 
 ## Coin wallet
 
@@ -188,7 +220,8 @@ Our service providers:
   including the United States.
 
 Data sent to these services from Türkiye is processed abroad. Leaderboard
-and wallet data is sent only when you select **JOIN** or **OPEN WALLET**;
+and wallet data is sent only when you select **JOIN** (or tick the
+leaderboard box and select **CONTINUE**) or **OPEN WALLET**;
 ad data may be sent while the advertising service is used. When the ad
 settings are read, only the connection itself (your IP address) reaches
 the server.
@@ -204,21 +237,24 @@ For processing conditions under Turkish law:
   (Article 5(2)(f)). Processing for non-personalised ads does not rely on
   explicit consent; Google's own policies also apply.
 - Personalised ads rely on your explicit consent (Article 5(1)). Where
-  Google's form is not shown, consent is given on **AD CONSENT**
-  (REKLAM İZNİ) and may be withdrawn in Settings → **AD PRIVACY**
-  (REKLAM TERCİHLERİ); where the form is shown, its choices apply.
+  Google's form is not shown, consent is given with the box on
+  **PERMISSIONS** (İZİNLER) at first launch or in Settings → **AD PRIVACY**
+  (REKLAM TERCİHLERİ), and may be withdrawn there; where the form is
+  shown, its choices apply.
 
 The leaderboard and wallet screens explain storage in Sweden before
-**JOIN** and **OPEN WALLET**; selecting these buttons gives your consent
-to the transfer. Where Google's form is not shown, **AD CONSENT**
-(REKLAM İZNİ) also explains processing of personalisation data abroad,
-including in the United States.
+**JOIN**, the leaderboard box and **OPEN WALLET**; with these you give
+your consent to the transfer. Where Google's form is not shown,
+**PERMISSIONS** (İZİNLER) and **AD PRIVACY** (REKLAM TERCİHLERİ) also
+explain processing of personalisation data abroad, including in the
+United States.
 
 ## Retention
 
 | Record | Retention and deletion |
 | --- | --- |
 | Leaderboard account, score and nickname | Until the account is deleted or the season closes. After the season closes, these records are deleted within 30 days. |
+| Leaderboard run tickets (from 0.5.2) | Deleted 7 days after the run started; at once when the account is deleted. |
 | Coin wallet: balance, Coin movements, items bought with Coin, run and daily goal records | Until you delete the wallet. A wallet not used at all for 12 months is deleted together with its account. |
 | Wallet frozen in a Google conflict | 30 days; then deleted together with its account. |
 | Sessions, refresh tokens and session IP / client information (for both accounts) | Linked to the account and may remain until account deletion. Account deletion includes the associated session records. |
@@ -239,8 +275,8 @@ change; this policy is updated before such a change takes effect.
 
 **Leaderboard account, in the game:** On the globe tab of the **LEADERBOARDS** (REKORLAR)
 screen, tap **DELETE MY DATA** (VERİLERİMİ SİL) and tap again to confirm. When deletion succeeds, the
-anonymous account and its associated active score, nickname and session
-records are removed.
+anonymous account and its associated active score, nickname, run ticket
+and session records are removed.
 
 **Coin wallet, in the game:** In the settings, tap **DELETE MY WALLET**
 (CÜZDANIMI SİL) and confirm with **SURE? DELETE** (EMİN MİSİN? SİL). Your
@@ -290,8 +326,9 @@ Parents and legal guardians can send privacy questions or deletion
 requests to the contact address above.
 
 The game does not ask for your age or date of birth. In countries
-where Google's form is not shown, personalisation is enabled only by
-**ALLOW** (İZİN VER); otherwise non-personalised ads are shown. Where
+where Google's form is not shown, personalisation is enabled only by your
+explicit choice (the box on **PERMISSIONS**, or **ALLOW** (İZİN VER) in
+the settings); otherwise non-personalised ads are shown. Where
 the form is shown, Google's form choices apply.
 
 ## Your rights and requests
