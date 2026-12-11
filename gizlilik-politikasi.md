@@ -2,7 +2,7 @@
 
 [English](privacy-policy.md) · [Kullanım koşulları](kullanim-kosullari.md) · [Verilerini silme](#silme)
 
-Son güncelleme: 9 Aralık 2026
+Son güncelleme: 11 Aralık 2026
 
 Yumu Drop, **YEETS! Games** markasıyla geliştirilir. Gizlilik ve veri silme
 başvuruları için [yeetsgames45@gmail.com](mailto:yeetsgames45@gmail.com)
@@ -16,8 +16,10 @@ adresine ulaşabilirsin.
 - Oyunda Google'ın AdMob hizmetiyle **reklam** gösterilir. Google reklam
   için cihazının reklam kimliğini, IP adresini ve uygulamayı nasıl
   kullandığına dair bilgileri işler ([Reklamlar](#reklamlar)).
-- **Çevrimiçi sıralama** isteğe bağlıdır. **KATIL** dediğinde oyun senin için
-  anonim bir hesap açar ve skorun yurt dışındaki bir sunucuda saklanır.
+- **Çevrimiçi sıralama** isteğe bağlıdır. **KATIL** dediğinde ya da ilk
+  açılışta sıralama kutusunu işaretlediğinde oyun senin için anonim bir hesap
+  açar ve skorun yurt dışındaki bir sunucuda saklanır
+  ([Çevrimiçi sıralama](#siralama)).
 - **Coin cüzdanı** isteğe bağlıdır. **CÜZDANI AÇ** dediğinde ayrı bir anonim
   hesap açılır; Coin'lerin ve Coin'le aldıkların aynı sunucuda saklanır.
   Cüzdanı Google hesabına bağlamak da isteğe bağlıdır.
@@ -27,9 +29,13 @@ adresine ulaşabilirsin.
 
 Ayarların, görev ve kariyer ilerlemen, seçtiğin görünüm, tema ve sahip olduğun profil avatarları ile cihazdaki
 **en iyi 10 turun** ayrıntıları (puan, cihaz tarihi, görünüm, aşama ve en iyi
-seri) yerel olarak saklanır. Çevrimiçi sıralama bu geçmiş listeyi göndermez.
-Katılırsan yenileme anahtarın, takma ad seçimin ve gönderilmeyi bekleyen en
-iyi skor da cihazında saklanır. Cüzdan açtıysan cüzdan hesabının oturum
+seri) yerel olarak saklanır. Çevrimiçi sıralama bu listeyi göndermez;
+katıldığında yalnızca en iyi Arcade skorun gider ([aşağıda](#siralama)).
+Katılırsan yenileme anahtarın, takma ad seçimin, gönderilmeyi bekleyen en
+iyi skor ve o turun bileti de cihazında saklanır. İlk açılıştaki sıralama
+cevabın, sıralamaya hiç katılıp katılmadığın ve rekor hatırlatmalarının
+sayısı ile son günü de cihazında tutulur; bunlar sunucuya gönderilmez.
+Cüzdan açtıysan cüzdan hesabının oturum
 anahtarı ve henüz gönderilmemiş turların kaydı da cihazında tutulur.
 Reklam izleyerek açtığın ürünlerin ilerlemesi, reklam tercihin, sunucumuzdan
 son okunan reklam ayarları ve o gün tur sonunda kaç reklam gösterildiği de
@@ -66,19 +72,28 @@ açmak için kendi seçtiğin **REKLAM İZLE** ile.
   bağlantıda olduğu gibi sunucu IP adresini görür ve API istek günlüklerinde
   1 gün tutar.
 
-Google'ın formunun çıkmadığı ülkelerde (Türkiye dahil) menüye ilk
-geldiğinde oyunun **REKLAM İZNİ** sayfası kişiselleştirilmiş reklam için
-açık rızanı sorar. **İZİN VER** ve **İZİN VERME** eşit seçeneklerdir;
-yanıt vermediğinde, geri döndüğünde veya izin vermediğinde reklamlar
-kişiselleştirilmez. İzin vermesen de oynayabilirsin. Tercihini
-Ayarlar → **REKLAM TERCİHLERİ**'nden değiştirebilir veya geri alabilirsin.
+Google'ın formunun çıkmadığı ülkelerde (Türkiye dahil) oyun ilk açılışta
+**İZİNLER** sayfasında kişiselleştirilmiş reklam için açık rızanı sorar.
+**KİŞİSELLEŞTİRİLMİŞ REKLAM** kutusu boş gelir; reklamlar yalnızca kutuyu
+işaretleyip **DEVAM** dediğinde kişiselleştirilir. Kutuyu boş bıraktığında
+veya geri döndüğünde reklamlar kişiselleştirilmez. İzin vermesen de
+oynayabilirsin. Tercihini Ayarlar → **REKLAM TERCİHLERİ**'nden, eşit
+**İZİN VER** ve **İZİN VERME** seçenekleriyle değiştirebilir veya geri
+alabilirsin. Oyunun 0.5.2'den önceki sürümlerinde ilk soru da ayrı bir
+**REKLAM İZNİ** sayfasında bu iki eşit seçenekle sorulur.
 Kişiselleştirilmemiş reklamda da Google IP adresini, cihaz kimliklerini
 ve tanılama bilgilerini işler; bu seçenek veri aktarımını tamamen durdurmaz.
 
+<a id="siralama"></a>
+
 ## Çevrimiçi sıralamaya katıldığında
 
-**REKORLAR** ekranının dünya simgeli sekmesinde **KATIL** seçeneğine
-dokunduğunda oyun HTTPS üzerinden Supabase'e bağlanır. Hesap rastgele oluşturulan benzersiz bir kimlikle tanınır. Hesabı
+Sıralamaya **REKORLAR** ekranının dünya simgeli sekmesindeki **KATIL** ile
+katılırsın. Oyunun 0.5.2 sürümünden itibaren iki yol daha vardır: ilk
+açılıştaki **İZİNLER** sayfasında **DÜNYA SIRALAMASI** kutusunu işaretleyip
+**DEVAM** demek ve yeni bir rekordan sonra çıkan hatırlatmada **KATIL**
+demek. Kutu boş gelir; boş bırakmak veya geri dönmek katılmamak demektir.
+Katıldığında oyun HTTPS üzerinden Supabase'e bağlanır. Hesap rastgele oluşturulan benzersiz bir kimlikle tanınır. Hesabı
 oluşturmak veya sıralamada yer almak için gerçek ad, e-posta, telefon veya
 konum istenmez. Takma ad oyun içindeki hazır kelime listelerinden seçilir.
 
@@ -88,7 +103,14 @@ konum istenmez. Takma ad oyun içindeki hazır kelime listelerinden seçilir.
 - Oyun, katılımdan sonra tamamlanan uygun Arcade turlarının skorunu, rastgele
   tur kimliğini, sezonu, isabet sayısını ve süresini gönderir. İsabet sayısı ve
   süre yalnızca aralık kontrolünde kullanılır; bunlar sıralama veritabanına
-  yazılmaz.
+  yazılmaz. 0.5.2 sürümünden itibaren katıldığın anda cihazdaki en iyi
+  Arcade skorun da isabet sayısı ve süre olmadan gönderilir.
+- 0.5.2 sürümünden itibaren oyun her uygun Arcade turunun başında sunucudan
+  bir tur bileti alır ve skoru bu biletle gönderir. Sunucu biletin rastgele
+  kimliğini, turun başlangıç zamanını ve gününü ve biletin kullanılıp
+  kullanılmadığını hesabınla ilişkili olarak saklar; skoru turun süresine
+  göre sınırlar. Bu, sahte skorları önlemek içindir. Biletler 7 gün sonra
+  silinir.
 - Sunucu hesap başına en iyi Arcade skorunu, skorun ulaşıldığı ve son
   gönderildiği zamanları, tur kimliğini, sezonu, Yumu numarasını ve takma
   adın liste seçimlerini ve kullandığın profil avatarının numarasını saklar.
@@ -101,6 +123,13 @@ konum istenmez. Takma ad oyun içindeki hazır kelime listelerinden seçilir.
 
 **PAYLAŞIMI DURDUR** yeni skor ve profil (ad/avatar) gönderimini kapatır. Mevcut hesabı ve
 sıralama satırını silmek için **VERİLERİMİ SİL** seçeneğini kullan.
+
+**Rekor hatırlatması (0.5.2'den):** İlk açılışta katılmadıysan, yeni bir
+Arcade rekoru yaptığında oyun günde en çok bir kez sıralamaya katılmak
+isteyip istemediğini sorar. Bu soru için sunucuya hiçbir şey gönderilmez;
+kaç kez sorulduğu ve son günü yalnızca cihazında tutulur. Üçüncü
+hatırlatmadan itibaren **BİR DAHA SORMA** kutusuyla soruyu kapatabilirsin.
+Bir kez katıldıysan, sonra ayrılsan da hatırlatma gelmez.
 
 ## Coin cüzdanı
 
@@ -176,7 +205,8 @@ Hizmet sağlayıcılarımız:
   işleyebilir.
 
 Türkiye'den bu hizmetlere giden veriler yurt dışında işlenir. Sıralama ve
-cüzdan verileri yalnızca **KATIL** veya **CÜZDANI AÇ** dediğinde, reklam
+cüzdan verileri yalnızca **KATIL** dediğinde (ya da sıralama kutusunu
+işaretleyip **DEVAM** dediğinde) veya **CÜZDANI AÇ** dediğinde, reklam
 verileri ise reklam hizmeti kullanılırken gönderilebilir. Reklam ayarları
 okunurken sunucuya yalnızca bağlantının kendisi (IP adresi) ulaşır.
 
@@ -191,20 +221,22 @@ Türkiye'deki işleme şartları bakımından:
   şartı esas alınır (m. 5/2-f). Kişiselleştirilmemiş reklama ilişkin
   işlemler açık rızaya dayanmaz; Google'ın kendi politikaları da geçerlidir.
 - Kişiselleştirilmiş reklam, açık rızana dayanır (m. 5/1). Google'ın
-  formunun çıkmadığı yerde rıza **REKLAM İZNİ**'nde verilir ve
-  Ayarlar → **REKLAM TERCİHLERİ**'nden geri alınabilir; formun çıktığı
-  yerde o formdaki tercihler geçerlidir.
+  formunun çıkmadığı yerde rıza ilk açılışta **İZİNLER**'deki kutuyla ya
+  da Ayarlar → **REKLAM TERCİHLERİ**'nde verilir ve oradan geri alınabilir;
+  formun çıktığı yerde o formdaki tercihler geçerlidir.
 
-Sıralama ve cüzdan ekranları, İsveç'te saklama bilgisini **KATIL** ve
-**CÜZDANI AÇ** öncesinde gösterir; bu düğmelerle aktarıma onay verirsin.
-Google'ın formunun çıkmadığı yerde **REKLAM İZNİ** de kişiselleştirme
-verilerinin ABD dahil yurt dışında işlenmesini açıklar.
+Sıralama ve cüzdan ekranları, İsveç'te saklama bilgisini **KATIL**,
+sıralama kutusu ve **CÜZDANI AÇ** öncesinde gösterir; bunlarla aktarıma
+onay verirsin. Google'ın formunun çıkmadığı yerde **İZİNLER** ve
+**REKLAM TERCİHLERİ** de kişiselleştirme verilerinin ABD dahil yurt dışında
+işlenmesini açıklar.
 
 ## Saklama süreleri
 
 | Kayıt | Saklama ve silme |
 | --- | --- |
 | Sıralama hesabı, skor ve takma ad | Hesap silinene veya sezon kapanana kadar. Sezon kapandıktan sonra bu kayıtlar en geç 30 gün içinde silinir. |
+| Sıralamanın tur biletleri (0.5.2'den) | Turun başlangıcından 7 gün sonra silinir; hesap silinince hemen. |
 | Coin cüzdanı: bakiye, Coin hareketleri, Coin'le alınan ürünler, tur ve günlük hedef kayıtları | Cüzdanı silene kadar. 12 ay boyunca hiç kullanılmayan cüzdan, hesabıyla birlikte silinir. |
 | Google çakışmasında dondurulan cüzdan | 30 gün; sonra hesabıyla birlikte silinir. |
 | Oturum, yenileme anahtarları ve oturuma bağlı IP / istemci bilgileri (iki hesap için de) | Hesaba bağlıdır ve hesap silinene kadar kalabilir. Hesabın silinmesi ilişkili oturum kayıtlarını da kapsar. |
@@ -225,7 +257,7 @@ durumda politika, değişiklik uygulanmadan önce güncellenir.
 
 **Sıralama hesabı, oyunda:** **REKORLAR** ekranının dünya simgeli sekmesinde **VERİLERİMİ
 SİL** seçeneğine dokun ve ikinci dokunuşla onayla. İşlem başarılı olursa anonim hesabın ve ilişkili
-aktif skor, takma ad ve oturum kayıtların silinir.
+aktif skor, takma ad, tur bileti ve oturum kayıtların silinir.
 
 **Coin cüzdanı, oyunda:** Ayarlar'da **CÜZDANIMI SİL** seçeneğine dokun ve
 **EMİN MİSİN? SİL** ile onayla. Cüzdanın, Coin'lerin, Coin'le aldıkların,
@@ -273,8 +305,9 @@ istemez. Ebeveynler veya yasal temsilciler gizlilik sorularını ve silme
 başvurularını yukarıdaki iletişim adresine iletebilir.
 
 Oyun yaşını veya doğum tarihini sormaz. Google'ın formunun çıkmadığı
-ülkelerde kişiselleştirme yalnızca **İZİN VER** yanıtıyla açılır; izin
-yoksa kişiselleştirilmemiş reklamlar gösterilir. Formun çıktığı ülkelerde
+ülkelerde kişiselleştirme yalnızca senin açık seçiminle açılır
+(**İZİNLER**'deki kutu ya da Ayarlar'daki **İZİN VER**); izin yoksa
+kişiselleştirilmemiş reklamlar gösterilir. Formun çıktığı ülkelerde
 Google'ın formundaki tercihler geçerlidir.
 
 ## Hakların ve başvuru yolların
