@@ -2,7 +2,7 @@
 
 [English](privacy-policy.md) · [Kullanım koşulları](kullanim-kosullari.md) · [Verilerini silme](#silme)
 
-Son güncelleme: 11 Aralık 2026
+Son güncelleme: 12 Aralık 2026
 
 Yumu Drop, **YEETS! Games** markasıyla geliştirilir. Gizlilik ve veri silme
 başvuruları için [yeetsgames45@gmail.com](mailto:yeetsgames45@gmail.com)
@@ -41,6 +41,12 @@ Reklam izleyerek açtığın ürünlerin ilerlemesi, reklam tercihin, sunucumuzd
 son okunan reklam ayarları ve o gün tur sonunda kaç reklam gösterildiği de
 cihazındadır. Uygulamayı kaldırmak veya verilerini temizlemek yerel
 kayıtları kaldırır. Sunucudaki hesaplar için [silme adımlarını izle](#silme).
+
+Google'a bağlama hatırlatmalarını sunan sürümlerde, bunların tekrarını
+sınırlamak için cüzdan kimliğine göre ilk görülen UTC günü, ilk oturum
+etiketi (giriş anahtarı değildir), gösterim sayısı, kullanılmış hatırlatma
+türleri ve BİR DAHA SORMA tercihi cihazında tutulur. Bu hatırlatma
+bilgileri sunucuya gönderilmez.
 
 <a id="reklamlar"></a>
 
@@ -148,6 +154,10 @@ istenmez.
 - Bu bilgileri Coin'i doğru hesaplamak, güvenle saklamak ve kötüye kullanımı
   önlemek (örneğin günlük kazanç sınırı) için işleriz. Diğer oyunculara
   gösterilmez ve reklam için kullanılmaz.
+- Google'a bağlama hediyesi sunuluyorsa, sunucu hediyenin tek seferlik
+  verilmesini sağlamak için cüzdanını, tekil işlem kaydını, tutarı ve zamanı
+  ayrı bir Coin hareketi olarak saklar. Bu hareket de cüzdan kayıtlarının
+  saklama ve silme kurallarına tabidir.
 - Sıralamada olduğu gibi Supabase, oturum sırasında IP adresini ve
   istemcinin teknik bilgisini işleyebilir.
 - İnternet yokken oynadığın turlar cihazında bekler ve bağlantı gelince

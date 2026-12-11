@@ -2,7 +2,7 @@
 
 [Türkçe](gizlilik-politikasi.md) · [Terms of service](terms-of-service.md) · [Deleting your data](#delete)
 
-Last updated: 11 December 2026
+Last updated: 12 December 2026
 
 Yumu Drop is developed under the **YEETS! Games** brand. For privacy
 questions and deletion requests, contact
@@ -45,6 +45,12 @@ settings last read from our server and how many end-of-run ads were shown
 today are also on your device. Uninstalling the game or clearing app data
 removes local records. For the server accounts, follow the
 [deletion steps](#delete).
+
+In versions offering Google-link reminders, the device keeps, per wallet
+ID, the first UTC day seen, the first session label (not a sign-in token),
+the number of offers shown, the reminder types already used and your
+DON'T ASK AGAIN preference. This limits repeated reminders. These reminder
+details are not sent to the server.
 
 <a id="ads"></a>
 
@@ -160,6 +166,10 @@ created for it; no name, email or phone number is asked for.
 - We process this information to count Coin correctly, keep it safe and
   prevent abuse (for example, a daily earning cap). It is not shown to
   other players and not used for advertising.
+- If a Google-link bonus is offered, the server records your wallet, a
+  unique transaction record, the amount and time as a separate Coin movement
+  to ensure it is paid only once. The wallet records' retention and deletion
+  rules also apply to this movement.
 - As with the leaderboard, Supabase may process your IP address and
   technical client information during a session.
 - Runs played without internet wait on your device and are sent once you
