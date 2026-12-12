@@ -154,7 +154,7 @@ istenmez.
 - Bu bilgileri Coin'i doğru hesaplamak, güvenle saklamak ve kötüye kullanımı
   önlemek (örneğin günlük kazanç sınırı) için işleriz. Diğer oyunculara
   gösterilmez ve reklam için kullanılmaz.
-- Google'a bağlama hediyesi sunuluyorsa, sunucu hediyenin tek seferlik
+- Google'a bağlama hediyesi sunuluyorsa, sunucu hediyenin cüzdan başına tek seferlik
   verilmesini sağlamak için cüzdanını, tekil işlem kaydını, tutarı ve zamanı
   ayrı bir Coin hareketi olarak saklar. Bu hareket de cüzdan kayıtlarının
   saklama ve silme kurallarına tabidir.
