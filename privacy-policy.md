@@ -168,7 +168,7 @@ created for it; no name, email or phone number is asked for.
   other players and not used for advertising.
 - If a Google-link bonus is offered, the server records your wallet, a
   unique transaction record, the amount and time as a separate Coin movement
-  to ensure it is paid only once. The wallet records' retention and deletion
+  to ensure it is paid only once per wallet. The wallet records' retention and deletion
   rules also apply to this movement.
 - As with the leaderboard, Supabase may process your IP address and
   technical client information during a session.
