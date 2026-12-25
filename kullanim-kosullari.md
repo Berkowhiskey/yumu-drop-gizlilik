@@ -12,10 +12,10 @@ erişme koşulları.
 > Sanal ürünler ve Coin yalnızca oyun içinde kullanılır.
 >
 > Oyun reklam içerir; ödüllü reklamlar isteğe bağlıdır. Coin oynayarak
-> kazanılan bir oyun içi puandır: gerçek parayla alınamaz ve parasal değeri
-> yoktur. 0.6.1 sürümünden itibaren gerçek parayla yalnızca tek seferlik
-> reklam kaldırma ürünü sunulabilir; önceki sürümlerde gerçek parayla satın
-> alma yoktur. Önizleme veya "yakında" etiketi bir satın alma değildir.
+> kazanılan bir oyun içi puandır ve nakde çevrilemez. Gerçek parayla satın
+> alma isteğe bağlıdır: 0.6.1 sürümünden itibaren tek seferlik reklam
+> kaldırma, 0.7.0 sürümünden itibaren Coin paketleri sunulabilir; 0.6.1'den
+> önceki sürümlerde gerçek parayla satın alma yoktur. Önizleme veya "yakında" etiketi bir satın alma değildir.
 >
 > Bu özet, aşağıdaki koşulların tamamının yerine geçmez.
 
@@ -100,21 +100,27 @@ başına kayıtlı seçiminizi değiştirmez.
 ## 06 · Coin ve dijital ürünler
 
 Coin; uygun oyun turları, ilk ders ve günlük hedeflerle kazanılan bir oyun
-içi puandır. Bu sürümde Coin gerçek parayla alınamaz; Coin paketleri
-"YAKINDA" olarak gösterilir. Görünümler, temalar ve avatarlar Yumu Drop
+içi puandır. 0.7.0 sürümünden itibaren gerçek parayla Coin paketi de
+sunulabilir (bölüm 07); önceki sürümlerde ve satışın kapalı olduğu zamanlarda
+paketler "YAKINDA" olarak gösterilir. Coin'le ek can, skor veya sıralama
+avantajı satılmaz. Görünümler, temalar ve avatarlar Yumu Drop
 içinde kullanılan dijital içeriklerdir. Açılma yolları (Coin, reklam izleme
 veya görevler), gereklilikler ve Coin fiyatları oyun içinde gösterilir.
 Özellikler sürümlere göre farklılık gösterebilir.
 
 Coin bir sanal oyun puanıdır; mevduat, yatırım veya ödeme aracı değildir.
-Parasal değeri yoktur: nakde çevrilemez, para karşılığı bozdurulamaz, diğer
-oyunculara devredilemez ve oyun dışında satılamaz.
+Satın alınmış olsa bile nakde çevrilemez, para karşılığı bozdurulamaz, diğer
+oyunculara devredilemez ve oyun dışında kullanılamaz veya satılamaz. Bu kural
+iadeye ilişkin kanuni haklarınızı etkilemez.
 
 Coin cüzdanı isteğe bağlıdır ve **CÜZDANI AÇ** ile açılır. Cüzdanı
-Ayarlar'daki **CÜZDANIMI SİL** ile sildiğinizde bakiyeniz, Coin'le
-aldıklarınız ve cüzdan hesabı hemen ve geri dönüşsüz silinir. 12 ay hiç
-kullanılmayan cüzdan da silinir. Google hesabınızda başka bir cüzdan
-bulunduğunda seçmediğiniz cüzdan dondurulur ve 30 gün sonra silinir.
+Ayarlar'daki **CÜZDANIMI SİL** ile sildiğinizde satın aldığınız Coin dâhil
+bakiyeniz, Coin'le aldıklarınız ve cüzdan hesabı hemen ve geri dönüşsüz
+silinir; silme işlemi kendiliğinden para iadesi başlatmaz. 12 ay hiç
+kullanılmayan cüzdan da silinir; içinde iade edilmemiş, gerçek parayla alınmış
+Coin paketi bulunan cüzdan bu nedenle silinmez. Google hesabınızda başka bir
+cüzdan bulunduğunda seçmediğiniz cüzdan dondurulur ve 30 gün sonra, varsa satın
+alınmış Coin'le birlikte silinir.
 Ayrıntılar [Gizlilik Politikası](gizlilik-politikasi.md)'ndadır.
 
 Gelecekteki kazanç oranlarını, hedefleri ve katalog tekliflerini
@@ -134,9 +140,22 @@ parayla ödeme yoktur. Ürün yalnızca turlar arasındaki geçiş reklamların�
 kaldırır; isteğe bağlı can ve ürün açma reklamları kalır. Abonelik değildir.
 Hak, satın alan Google Play hesabına bağlıdır ve aynı hesapla geri yüklenir.
 
-Coin gerçek parayla satılmaz. Coin paketleri veya başka ürünler eklenirse bu
-koşullar ondan önce güncellenir. Bu koşulları kabul etmek için satın alma
-yapmanız gerekmez.
+**Coin paketleri.** 0.7.0 sürümünden itibaren oyun, Google Play üzerinden 500,
+1500 ve 5000 Coin'lik paketler sunabilir; önceki sürümlerde Coin gerçek
+parayla satılmaz. Paket almak için Coin cüzdanınızın Google hesabınıza bağlı
+olması gerekir. Coin, Google Play ödemeyi onayladıktan sonra satın almayı
+başlatan cüzdana eklenir. Bekleyen ödemede Coin, ödeme tamamlanınca gelir.
+Ödeme alınmış ama Coin eklenememişse oyun işlemi yeniden dener; teslim
+tamamlanamazsa Google Play'in ödemeyi kendiliğinden iade etmesi beklenir. Paket
+abonelik değildir.
+
+Bir Coin paketi iade edilirse o paketin Coin'leri geri alınır. Coin'lerin bir
+kısmını harcadıysanız eksik kalan miktar Coin borcu olarak kaydedilir ve sonra
+oynayarak kazandığınız Coin'den düşülür. Coin borcu para borcu değildir; sizden
+ödeme istenmez ve daha önce aldığınız görünümler geri alınmaz.
+
+Başka ürünler eklenirse bu koşullar ondan önce güncellenir. Bu koşulları kabul
+etmek için satın alma yapmanız gerekmez.
 
 Satın almayı onaylamadan önce yetkili ödeme ekranındaki ürünü, miktarı,
 toplam fiyatı, para birimini ve vergileri kontrol edin. İşlemde ödeme

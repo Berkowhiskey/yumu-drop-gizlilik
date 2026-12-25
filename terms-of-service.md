@@ -12,9 +12,9 @@ digital content.
 > optional. Virtual items and Coin are for use inside the game.
 >
 > The game contains ads; rewarded ads are optional. Coin is an in-game score
-> earned by playing: it cannot be bought with real money and has no monetary
-> value. From version 0.6.1, the only item that may be offered for real money is
-> a one-time ad removal; earlier versions have no real-money purchases. A
+> earned by playing and cannot be cashed out. Real-money purchases are optional:
+> a one-time ad removal may be offered from version 0.6.1 and Coin packs from
+> version 0.7.0; versions before 0.6.1 have no real-money purchases. A
 > preview or "coming soon" label is not a purchase.
 >
 > This summary does not replace the full terms below.
@@ -96,22 +96,28 @@ used as owned content. A preview alone does not change your saved selection.
 ## 06 · Coin and digital items
 
 Coin is an in-game score earned through eligible runs, the first lesson and
-daily goals. In this version Coin cannot be bought with real money; Coin
-packs are shown as "COMING SOON". Skins, themes and avatars are digital
+daily goals. From version 0.7.0, Coin packs may also be offered for real money
+(section 07); in earlier versions, and while sales are closed, packs are shown
+as "COMING SOON". Coin does not buy extra lives, score or any leaderboard
+advantage. Skins, themes and avatars are digital
 content for use within Yumu Drop. Unlock routes (Coin, watching ads or
 missions), requirements and Coin prices are shown in the game. Features may
 differ between versions.
 
 Coin is a virtual game score, not a deposit, investment or payment
-instrument. It has no monetary value: it cannot be cashed out, exchanged for
-money, transferred to other players or sold outside the game.
+instrument. Even when bought, it cannot be cashed out, exchanged for money,
+transferred to other players, or used or sold outside the game. This rule does
+not affect your statutory refund rights.
 
 The Coin wallet is optional and opens with **OPEN WALLET** (CÜZDANI AÇ). If
 you delete it with **DELETE MY WALLET** (CÜZDANIMI SİL) in the settings, your
-balance, what you bought with Coin and the wallet account are deleted at once
-and for good. A wallet not used at all for 12 months is deleted too. If your
-Google account already has another wallet, the one you do not choose is
-frozen and deleted after 30 days. See the [Privacy Policy](privacy-policy.md)
+balance (including Coin you paid for), what you bought with Coin and the wallet
+account are deleted at once and for good; deleting the wallet does not by itself
+start a refund. A wallet not used at all for 12 months is deleted too; a wallet
+holding a Coin pack bought with real money and not refunded is not deleted for
+that reason. If your Google account already has another wallet, the one you do
+not choose is frozen and deleted after 30 days, together with any Coin bought in
+it. See the [Privacy Policy](privacy-policy.md)
 for details.
 
 We may balance future earning rates, goals and catalog offers. Changes must
@@ -132,9 +138,22 @@ and for unlocking items remain. It is not a subscription. The entitlement
 belongs to the Google Play account that bought it and is restored with the same
 account.
 
-Coin is not sold for real money. If Coin packs or other items are added, these
-terms will be updated before then. You do not need to buy anything to agree to
-these terms.
+**Coin packs.** From version 0.7.0, the game may offer packs of 500, 1500 and
+5000 Coin through Google Play; earlier versions do not sell Coin for real money.
+To buy a pack, your Coin wallet must be linked to your Google account. Coin is
+added to the wallet that started the purchase once Google Play confirms the
+payment. With a pending payment, Coin arrives when the payment completes. If you
+were charged but Coin could not be added, the game tries again; if delivery
+cannot be completed, Google Play is expected to refund the payment
+automatically. A pack is not a subscription.
+
+If a Coin pack is refunded, the Coin of that pack is taken back. If you have
+spent some of it, the missing amount is recorded as a Coin debt and deducted from
+Coin you later earn by playing. A Coin debt is not a debt of money: you are not
+asked to pay it, and skins you already bought are not taken back.
+
+If other items are added, these terms will be updated before then. You do not
+need to buy anything to agree to these terms.
 
 Before confirming a purchase, check the item, amount, total price, currency
 and any taxes shown in the authorized checkout. The checkout price is the

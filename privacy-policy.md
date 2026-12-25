@@ -2,7 +2,7 @@
 
 [Türkçe](gizlilik-politikasi.md) · [Terms of service](terms-of-service.md) · [Deleting your data](#delete)
 
-Last updated: 15 December 2026
+Last updated: 25 December 2026
 
 Yumu Drop is developed under the **YEETS! Games** brand. For privacy
 questions and deletion requests, contact
@@ -25,6 +25,10 @@ questions and deletion requests, contact
   AÇ), a separate anonymous account is created; your Coin and what you
   bought with Coin are stored on the same server. Linking the wallet to a
   Google account is optional too.
+- **Real-money purchases** are optional and go through Google Play; we do not
+  receive your card details. The ad removal record stays on your device; the
+  order record of Coin packs is kept on our server
+  ([Coin packs](#coin-packs)).
 - We do not sell your data. The game has no analytics tool of our own.
 
 ## Information stored on your device
@@ -168,7 +172,10 @@ no reminder comes, even if you leave later.
 ## Coin wallet
 
 Coin is an in-game score: you earn it by playing and spend it on costumes
-and themes, as well as profile avatars. It cannot be bought with real money and has no monetary value.
+and themes, as well as profile avatars. From version 0.7.0,
+[Coin packs](#coin-packs) may also be offered for real money to those who
+want them; in earlier versions Coin cannot be bought. Coin cannot be cashed
+out or passed to another player.
 
 In versions offering profile avatars for Coin, the purchased avatar product
 ID and Coin transaction are stored in the same wallet. The device may keep
@@ -199,6 +206,41 @@ created for it; no name, email or phone number is asked for.
 - Joining the leaderboard does not open a wallet; deleting the wallet does
   not delete the leaderboard account.
 
+<a id="coin-packs"></a>
+
+## When you buy a Coin pack (may be offered from version 0.7.0)
+
+Coin packs are sold only through Google Play. Google handles the payment; we
+do not receive your card details. To buy a pack, your wallet must be linked
+to a Google account, so that you can bring your Coin back if you change
+phones.
+
+- **Sent to Google Play:** When the payment screen opens, the game gives
+  Google Play a digest (SHA-256) of your wallet account number; the number
+  itself, your name or your email address is not sent. The digest confirms
+  that the payment belongs to the right wallet. Google may also use it to
+  detect irregular purchases.
+- **Sent to our server:** After payment, the game sends the purchase token
+  issued by Play, together with your wallet session, to our verification
+  service at Supabase. The service asks Google about the order and gives the
+  Coin only if Google confirms it. The token itself is not stored.
+- **Stored order record:** a digest of the purchase token, the order number,
+  product, amount of Coin, state (pending, paid, cancelled, refunded),
+  whether it is a test order, the dates and your wallet account number. The
+  purchase and any refund are also written to your Coin movements.
+- **Refund checks:** A few times a day our server asks Google for the game's
+  refunded orders and for the state of unfinished Coin orders. The refund
+  list also covers ad removal; refunds that do not belong to Coin are not
+  recorded. We do not use or store details such as billing region and price
+  that Google's answer may contain.
+- **Coin debt:** The Coin of a refunded pack is taken back. If you have spent
+  some of it, the missing amount is kept in your wallet and deducted from
+  Coin you later earn by playing. This is not a debt of money.
+
+We process this information to deliver your Coin, handle refunds, prevent
+fraudulent payments and keep a record of the purchase. It is not shown to
+other players and not used for advertising.
+
 ## When you link your wallet to a Google account
 
 Linking your wallet to a Google account is optional; you can play without
@@ -208,7 +250,7 @@ account on this device.
 
 - You sign in to Google in your browser, on Google's own page. The game
   never sees your Google password and sends none of your game data to
-  Google.
+  Google during this sign-in.
 - During sign-in, Google gives our service provider Supabase your Google
   account ID, email address, name and a link to your profile picture. This
   information is stored on the same server as your wallet, in Supabase's
@@ -226,7 +268,7 @@ If your Google account already has another wallet, the game shows the
 balance of both wallets and asks which one to use. Balances are never
 combined. The wallet you do not choose is not deleted at once but frozen:
 it cannot be used, does not pass to another account and is deleted after
-30 days. If you keep the wallet on this device, your Google account details
+30 days, together with any Coin bought in it. If you keep the wallet on this device, your Google account details
 and email address are removed from the other wallet. If you cancel,
 nothing changes in either wallet.
 
@@ -239,35 +281,44 @@ the [steps below](#delete).
 ## Purposes and international transfers
 
 We process information to provide the services you choose (leaderboard,
-Coin wallet, Google link), manage sessions, protect the service from abuse,
+Coin wallet, Google link), handle purchases and refunds, manage sessions, protect the service from abuse,
 show ads and respond to data requests. We receive the information you
 provide in a support request by email and use it to assess and respond to
 your request.
 
 Our service providers:
 
-- **Supabase Inc.:** leaderboard, Coin wallet, Google link and ad settings.
-  The database is hosted in Stockholm, Sweden.
+- **Supabase Inc.:** leaderboard, Coin wallet, verification of Coin packs,
+  Google link and ad settings. The database is hosted in Stockholm, Sweden.
+  The verification service for Coin packs may run in another Supabase region
+  close to you; the order record is still stored in Sweden.
+- **Google Play:** real-money purchases. Google processes payment data under
+  its own policies.
 - **Google (AdMob):** ads. Google may also process data in other countries,
   including the United States.
 
 Data sent to these services from Türkiye is processed abroad. Leaderboard
 and wallet data is sent only when you select **JOIN** (or tick the
 leaderboard box and select **CONTINUE**) or **OPEN WALLET**;
-ad data may be sent while the advertising service is used. When the ad
+ad data may be sent while the advertising service is used. Coin pack data is
+sent only when you buy a pack. When the ad
 settings are read, only the connection itself (your IP address) reaches
 the server.
 
 For processing conditions under Turkish law:
 
 - Information needed to set up and provide the leaderboard, wallet and
-  Google-link services you choose is processed for entering into or
+  Google-link services you choose, and to deliver Coin you buy and handle its
+  refund, is processed for entering into or
   performing a contract (KVKK Article 5(2)(c)).
 - Service security, abuse prevention, logs and showing, measuring and
   securing non-personalised ads rely on legitimate interests, provided
   your fundamental rights and freedoms are not harmed
   (Article 5(2)(f)). Processing for non-personalised ads does not rely on
   explicit consent; Google's own policies also apply.
+- Keeping the purchase record after the wallet is deleted relies on
+  fulfilling legal obligations (Article 5(2)(ç)) and on establishing,
+  exercising or protecting a right (Article 5(2)(e)).
 - Personalised ads rely on your explicit consent (Article 5(1)). Where
   Google's form is not shown, consent is given with the box on
   **PERMISSIONS** (İZİNLER) at first launch or in Settings → **AD PRIVACY**
@@ -281,13 +332,16 @@ your consent to the transfer. Where Google's form is not shown,
 explain processing of personalisation data abroad, including in the
 United States.
 
+<a id="retention-periods"></a>
+
 ## Retention
 
 | Record | Retention and deletion |
 | --- | --- |
 | Leaderboard account, score and nickname | Until the account is deleted or the season closes. After the season closes, these records are deleted within 30 days. |
 | Leaderboard run tickets (from 0.5.2) | Deleted 7 days after the run started; at once when the account is deleted. |
-| Coin wallet: balance, Coin movements, items bought with Coin, run and daily goal records | Until you delete the wallet. A wallet not used at all for 12 months is deleted together with its account. |
+| Coin wallet: balance, Coin movements, items bought with Coin, run and daily goal records | Until you delete the wallet. A wallet not used at all for 12 months is deleted together with its account. A wallet holding a Coin pack bought with real money and not refunded is not deleted for being unused. |
+| Coin pack orders (from 0.7.0) | Until the wallet is deleted. When it is, a short purchase record remains of the orders that gave Coin: a digest of the purchase token, the order number, product, amount of Coin, state, test marker and dates. It holds no wallet or Google account details; the order number can be matched to the order in Google Play. It is deleted 10 years after the purchase. |
 | Wallet frozen in a Google conflict | 30 days; then deleted together with its account. |
 | Sessions, refresh tokens and session IP / client information (for both accounts) | Linked to the account and may remain until account deletion. Account deletion includes the associated session records. |
 | API request logs (including IP addresses) | One day. |
@@ -297,8 +351,8 @@ United States.
 | Database backups | The provider makes no automatic backups. Once a week, a backup is taken on the developer's own computer, on an encrypted disk; backups are kept for 4 weeks and then deleted. Deleted records therefore leave the backups within 4 weeks at the latest. Backups are used only to bring the service back after data loss and are not shared with anyone. |
 | Deletion and support requests (email) | The email is deleted once the request is resolved. The date, Yumu number and outcome of the request are kept as a record. |
 
-Because no real money is involved, Coin movements are not kept as
-financial records. If the plan or provider changes, these periods may
+Coin movements are not kept as financial records and are deleted with the
+wallet; only the short record of Coin packs above remains. If the plan or provider changes, these periods may
 change; this policy is updated before such a change takes effect.
 
 <a id="delete"></a>
@@ -314,7 +368,10 @@ and session records are removed.
 (CÜZDANIMI SİL) and confirm with **SURE? DELETE** (EMİN MİSİN? SİL). Your
 wallet, Coin, items bought with Coin, run records and wallet account
 (together with any Google link) are deleted at once and for good. This
-cannot be undone; your leaderboard account and records stay.
+cannot be undone; your leaderboard account and records stay. Coin you bought
+is lost too; deleting the wallet does not start a refund. If you bought a
+Coin pack, only the short purchase record in the
+[retention table](#retention-periods) remains.
 
 To remove local records and settings, clear the app's data or uninstall
 the game.
@@ -339,7 +396,8 @@ passwords.
     deleted in the end-of-season cleanup.
 - **Coin wallet linked to Google:** send the request from the email
   address of the Google account linked to the wallet. That address proves
-  ownership; the wallet and its account are deleted within 30 days.
+  ownership; the wallet and its account are deleted within 30 days. The short
+  purchase record remains as described above.
 - **Coin wallet not linked to Google:** its ownership cannot be proven
   outside the game. You can delete the wallet in the game; if you can no
   longer reach your device, the wallet is deleted on its own after 12

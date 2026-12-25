@@ -13,10 +13,12 @@ The English deletion section explains how requests are handled.
 
 İletişim / Contact: [yeetsgames45@gmail.com](mailto:yeetsgames45@gmail.com)
 
-4 Aralık 2026: Oyun reklam içerir. Çevrimiçi sıralama, Coin cüzdanı ve
+25 Aralık 2026: Oyun reklam içerir. Gerçek parayla satın alma isteğe
+bağlıdır ve Google Play üzerinden yapılır. Çevrimiçi sıralama, Coin cüzdanı ve
 cüzdanın Google'a bağlanması isteğe bağlıdır. Cüzdan Ayarlar'dan
 silinebilir.
 
-4 December 2026: The game contains ads. The online leaderboard, the Coin
+25 December 2026: The game contains ads. Real-money purchases are optional
+and go through Google Play. The online leaderboard, the Coin
 wallet and linking the wallet to Google are optional. The wallet can be
 deleted in the settings.

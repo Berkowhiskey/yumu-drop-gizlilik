@@ -2,7 +2,7 @@
 
 [English](privacy-policy.md) · [Kullanım koşulları](kullanim-kosullari.md) · [Verilerini silme](#silme)
 
-Son güncelleme: 15 Aralık 2026
+Son güncelleme: 25 Aralık 2026
 
 Yumu Drop, **YEETS! Games** markasıyla geliştirilir. Gizlilik ve veri silme
 başvuruları için [yeetsgames45@gmail.com](mailto:yeetsgames45@gmail.com)
@@ -23,6 +23,10 @@ adresine ulaşabilirsin.
 - **Coin cüzdanı** isteğe bağlıdır. **CÜZDANI AÇ** dediğinde ayrı bir anonim
   hesap açılır; Coin'lerin ve Coin'le aldıkların aynı sunucuda saklanır.
   Cüzdanı Google hesabına bağlamak da isteğe bağlıdır.
+- **Gerçek parayla satın alma** isteğe bağlıdır ve Google Play üzerinden
+  yapılır; kart bilgilerin bize gelmez. Reklam kaldırmanın kaydı cihazında,
+  Coin paketlerinin sipariş kaydı sunucumuzda durur
+  ([Coin paketleri](#coin-paketleri)).
 - Verilerini satmayız. Oyunda kendi analitik aracımız yoktur.
 
 ## Cihazında kalan bilgiler
@@ -156,7 +160,10 @@ Bir kez katıldıysan, sonra ayrılsan da hatırlatma gelmez.
 ## Coin cüzdanı
 
 Coin oyun içi bir puandır: oynayarak kazanılır, görünüm, tema ve profil avatarı almak için
-harcanır. Gerçek parayla satın alınamaz ve parasal değeri yoktur.
+harcanır. 0.7.0 sürümünden itibaren isteyene
+[Coin paketleri](#coin-paketleri) gerçek parayla da sunulabilir; önceki
+sürümlerde Coin satın alınamaz. Coin nakde çevrilemez ve başka oyuncuya
+aktarılamaz.
 
 Coin ile profil avatarı sunan sürümlerde satın alınan avatarın ürün kimliği
 ve Coin hareketi aynı cüzdanda tutulur. Yerel dosyada cüzdanı bekleyen avatar
@@ -186,6 +193,40 @@ istenmez.
 - Sıralamaya katılmak cüzdan açmak sayılmaz; cüzdanı silmek sıralama
   hesabını silmez.
 
+<a id="coin-paketleri"></a>
+
+## Coin paketi satın aldığında (0.7.0 sürümünden itibaren sunulabilir)
+
+Coin paketleri yalnızca Google Play üzerinden satılır. Ödemeyi Google işler;
+kart bilgilerin bize gelmez. Paket almak için cüzdanın Google hesabına bağlı
+olmalıdır; böylece telefonunu değiştirirsen Coin'lerini geri getirebilirsin.
+
+- **Google Play'e giden:** Ödeme ekranı açılırken oyun, cüzdan hesap
+  numaranın özetini (SHA-256) Google Play'e verir; numaranın kendisi, adın
+  veya e-postan gönderilmez. Özet, ödemenin doğru cüzdana ait olduğunu
+  doğrulamak içindir. Google onu olağan dışı satın almaları fark etmek için
+  de kullanabilir.
+- **Sunucumuza giden:** Ödemeden sonra oyun, Play'in verdiği satın alma
+  anahtarını (token) cüzdan oturumunla birlikte Supabase'deki doğrulama
+  hizmetimize gönderir. Hizmet siparişi Google'a sorar ve Coin'i ancak Google
+  onaylarsa verir. Anahtarın kendisi saklanmaz.
+- **Saklanan sipariş kaydı:** satın alma anahtarının özeti, sipariş numarası,
+  ürün, Coin miktarı, durum (bekliyor, ödendi, iptal, iade), test siparişi
+  olup olmadığı, tarihler ve cüzdan hesap numaran. Alım ve iade, Coin
+  hareketlerine de yazılır.
+- **İade takibi:** Sunucumuz günde birkaç kez Google'dan oyunun iade edilen
+  siparişlerini ve yarım kalan Coin siparişlerinin durumunu sorar. İade
+  listesi reklam kaldırmayı da kapsar; Coin'e ait olmayan iadeler
+  kaydedilmez. Google'ın cevabında bulunabilecek fatura bölgesi ve tutar gibi
+  bilgileri kullanmayız ve saklamayız.
+- **Coin borcu:** İade edilen paketin Coin'leri geri alınır. Bir kısmını
+  harcadıysan eksik kalan miktar cüzdanında tutulur ve sonra oynayarak
+  kazandığın Coin'den düşülür. Bu, para borcu değildir.
+
+Bu bilgileri Coin'ini teslim etmek, iadeleri işlemek, sahte ödemeleri önlemek
+ve satın alma kaydını tutmak için işleriz. Diğer oyunculara gösterilmez ve
+reklam için kullanılmaz.
+
 ## Cüzdanını Google hesabına bağladığında
 
 Cüzdanını Google hesabına bağlamak isteğe bağlıdır; oyunu bağlamadan da
@@ -194,7 +235,8 @@ kurduğunda cüzdanını geri getirebilirsin. Bağlamazsan cüzdan yalnızca bu
 cihazdaki hesaba bağlıdır.
 
 - Google'a tarayıcında, Google'ın kendi sayfasında giriş yaparsın. Oyun
-  Google parolanı görmez ve Google'a oyundaki verilerini göndermez.
+  Google parolanı görmez ve bu girişte Google'a oyundaki verilerini
+  göndermez.
 - Giriş sırasında Google, hizmet sağlayıcımız Supabase'e Google hesap
   numaranı, e-posta adresini, adını ve profil fotoğrafının bağlantısını
   iletir. Bu bilgiler cüzdanınla aynı sunucuda, Supabase'in kimlik
@@ -210,7 +252,8 @@ cihazdaki hesaba bağlıdır.
 Google hesabında zaten başka bir cüzdan varsa oyun iki cüzdanın bakiyesini
 gösterir ve hangisini kullanacağını sana sorar. Bakiyeler birleştirilmez.
 Seçmediğin cüzdan hemen silinmez, dondurulur: kullanılamaz, başka bir
-hesaba geçmez ve 30 gün sonra silinir. Bu cihazdaki cüzdanı seçersen Google
+hesaba geçmez ve 30 gün sonra, varsa satın alınmış Coin'leriyle birlikte
+silinir. Bu cihazdaki cüzdanı seçersen Google
 hesap bilgilerin ve e-posta adresin öteki cüzdandan silinir. Vazgeçersen
 cüzdanlarda hiçbir şey değişmez.
 
@@ -222,35 +265,44 @@ bilgileri silmez. Silmek için [aşağıdaki adımları](#silme) izle.
 ## İşleme amaçları ve yurt dışı aktarım
 
 Veriler; seçtiğin hizmetleri (sıralama, Coin cüzdanı, Google bağlama)
-sunmak, oturumu yönetmek, hizmeti kötüye kullanıma karşı korumak, reklam
+sunmak, satın almaları ve iadeleri işlemek, oturumu yönetmek, hizmeti kötüye kullanıma karşı korumak, reklam
 göstermek ve veri taleplerini yanıtlamak için işlenir. Destek başvurusunda
 ilettiğin bilgiler e-postayla alınır ve başvurunu değerlendirmek ve
 sonucunu bildirmek için kullanılır.
 
 Hizmet sağlayıcılarımız:
 
-- **Supabase Inc.:** sıralama, Coin cüzdanı, Google bağlantısı ve reklam
-  ayarları.
-  Veritabanı İsveç'in Stockholm bölgesindedir.
+- **Supabase Inc.:** sıralama, Coin cüzdanı, Coin paketlerinin
+  doğrulanması, Google bağlantısı ve reklam ayarları.
+  Veritabanı İsveç'in Stockholm bölgesindedir. Coin paketinin doğrulama
+  hizmeti sana yakın başka bir Supabase bölgesinde çalışabilir; sipariş kaydı
+  yine İsveç'te saklanır.
+- **Google Play:** gerçek parayla satın almalar. Google ödeme verilerini
+  kendi politikasına göre işler.
 - **Google (AdMob):** reklamlar. Google verileri ABD dahil başka ülkelerde de
   işleyebilir.
 
 Türkiye'den bu hizmetlere giden veriler yurt dışında işlenir. Sıralama ve
 cüzdan verileri yalnızca **KATIL** dediğinde (ya da sıralama kutusunu
 işaretleyip **DEVAM** dediğinde) veya **CÜZDANI AÇ** dediğinde, reklam
-verileri ise reklam hizmeti kullanılırken gönderilebilir. Reklam ayarları
+verileri ise reklam hizmeti kullanılırken gönderilebilir. Coin paketinin
+verileri yalnızca paket satın aldığında gönderilir. Reklam ayarları
 okunurken sunucuya yalnızca bağlantının kendisi (IP adresi) ulaşır.
 
 Türkiye'deki işleme şartları bakımından:
 
-- Seçtiğin sıralama, cüzdan ve Google bağlama hizmetini kurmak ve sunmak
-  için gerekli bilgiler, sözleşmenin kurulması veya ifası kapsamında
+- Seçtiğin sıralama, cüzdan ve Google bağlama hizmetini kurmak ve sunmak,
+  satın aldığın Coin'i teslim etmek ve iadesini işlemek için gerekli bilgiler,
+  sözleşmenin kurulması veya ifası kapsamında
   işlenir (KVKK m. 5/2-c).
 - Hizmet güvenliği, kötüye kullanımın önlenmesi, günlükler ve
   kişiselleştirilmemiş reklamların gösterilmesi, ölçülmesi ve güvenliği
   için, temel hak ve özgürlüklerine zarar vermemek kaydıyla meşru menfaat
   şartı esas alınır (m. 5/2-f). Kişiselleştirilmemiş reklama ilişkin
   işlemler açık rızaya dayanmaz; Google'ın kendi politikaları da geçerlidir.
+- Satın alma kaydının cüzdan silindikten sonra da saklanması, hukuki
+  yükümlülüklerin yerine getirilmesi (m. 5/2-ç) ile bir hakkın tesisi,
+  kullanılması veya korunması (m. 5/2-e) şartlarına dayanır.
 - Kişiselleştirilmiş reklam, açık rızana dayanır (m. 5/1). Google'ın
   formunun çıkmadığı yerde rıza ilk açılışta **İZİNLER**'deki kutuyla ya
   da Ayarlar → **REKLAM TERCİHLERİ**'nde verilir ve oradan geri alınabilir;
@@ -262,13 +314,16 @@ onay verirsin. Google'ın formunun çıkmadığı yerde **İZİNLER** ve
 **REKLAM TERCİHLERİ** de kişiselleştirme verilerinin ABD dahil yurt dışında
 işlenmesini açıklar.
 
+<a id="saklama"></a>
+
 ## Saklama süreleri
 
 | Kayıt | Saklama ve silme |
 | --- | --- |
 | Sıralama hesabı, skor ve takma ad | Hesap silinene veya sezon kapanana kadar. Sezon kapandıktan sonra bu kayıtlar en geç 30 gün içinde silinir. |
 | Sıralamanın tur biletleri (0.5.2'den) | Turun başlangıcından 7 gün sonra silinir; hesap silinince hemen. |
-| Coin cüzdanı: bakiye, Coin hareketleri, Coin'le alınan ürünler, tur ve günlük hedef kayıtları | Cüzdanı silene kadar. 12 ay boyunca hiç kullanılmayan cüzdan, hesabıyla birlikte silinir. |
+| Coin cüzdanı: bakiye, Coin hareketleri, Coin'le alınan ürünler, tur ve günlük hedef kayıtları | Cüzdanı silene kadar. 12 ay boyunca hiç kullanılmayan cüzdan, hesabıyla birlikte silinir. İçinde iade edilmemiş, gerçek parayla alınmış Coin paketi olan cüzdan kullanılmadığı için silinmez. |
+| Coin paketi siparişleri (0.7.0'dan) | Cüzdan silinene kadar. Cüzdan silinince Coin verilmiş siparişlerden kısa bir satın alma kaydı kalır: satın alma anahtarının özeti, sipariş numarası, ürün, Coin miktarı, durum, test bilgisi ve tarihler. Bu kayıtta cüzdan ve Google hesabı bilgin yoktur; sipariş numarası Google Play'deki siparişle eşleştirilebilir. Satın almadan 10 yıl sonra silinir. |
 | Google çakışmasında dondurulan cüzdan | 30 gün; sonra hesabıyla birlikte silinir. |
 | Oturum, yenileme anahtarları ve oturuma bağlı IP / istemci bilgileri (iki hesap için de) | Hesaba bağlıdır ve hesap silinene kadar kalabilir. Hesabın silinmesi ilişkili oturum kayıtlarını da kapsar. |
 | API istek günlükleri (IP adresi dahil) | 1 gün. |
@@ -278,8 +333,8 @@ işlenmesini açıklar.
 | Veritabanı yedekleri | Sağlayıcının otomatik yedeği yoktur. Haftada bir, geliştiricinin kendi bilgisayarında, şifrelenmiş bir diskte yedek alınır; yedekler 4 hafta saklanır, sonra silinir. Silinen kayıtlar bu yüzden yedeklerden en geç 4 hafta içinde çıkar. Yedekler yalnızca veri kaybından sonra hizmeti geri getirmek için kullanılır ve kimseyle paylaşılmaz. |
 | Silme ve destek başvuruları (e-posta) | Başvuru sonuçlandıktan sonra e-posta silinir. Başvurunun tarihi, Yumu numarası ve sonucu kayıt amacıyla saklanır. |
 
-Gerçek para kullanılmadığı için Coin hareketleri mali kayıt olarak
-saklanmaz. Plan veya sağlayıcı değişirse yukarıdaki süreler değişebilir; bu
+Coin hareketleri mali kayıt olarak saklanmaz ve cüzdanla birlikte silinir;
+yalnızca Coin paketlerinin yukarıdaki kısa kaydı kalır. Plan veya sağlayıcı değişirse yukarıdaki süreler değişebilir; bu
 durumda politika, değişiklik uygulanmadan önce güncellenir.
 
 <a id="silme"></a>
@@ -294,7 +349,9 @@ aktif skor, takma ad, tur bileti ve oturum kayıtların silinir.
 **EMİN MİSİN? SİL** ile onayla. Cüzdanın, Coin'lerin, Coin'le aldıkların,
 tur kayıtların ve cüzdan hesabın (varsa Google bağlantısıyla birlikte) hemen
 ve kalıcı olarak silinir. Bu işlem geri alınamaz; sıralama hesabın ve
-rekorların kalır.
+rekorların kalır. Satın aldığın Coin'ler de gider; cüzdanı silmek para iadesi
+başlatmaz. Coin paketi aldıysan yalnızca
+[saklama tablosundaki](#saklama) kısa satın alma kaydı kalır.
 
 Yerel rekorlarını ve ayarlarını kaldırmak için uygulama verilerini
 temizleyebilir veya oyunu kaldırabilirsin.
@@ -318,7 +375,7 @@ veya parola gönderme.
     sonu temizliğinde silinir.
 - **Google'a bağlı Coin cüzdanı:** başvuruyu cüzdana bağlı Google hesabının
   e-posta adresinden gönder. Bu adres sahipliğin kanıtıdır; cüzdan ve hesabı
-  en geç 30 gün içinde silinir.
+  en geç 30 gün içinde silinir. Kısa satın alma kaydı yukarıdaki gibi kalır.
 - **Google'a bağlı olmayan Coin cüzdanı:** sahipliği oyun dışından
   kanıtlanamaz. Cüzdanı oyundan silebilirsin; cihazına erişemiyorsan cüzdan
   12 ay kullanılmadığında kendiliğinden silinir.
