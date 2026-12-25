@@ -2,7 +2,7 @@
 
 [Türkçe](gizlilik-politikasi.md) · [Terms of service](terms-of-service.md) · [Deleting your data](#delete)
 
-Last updated: 12 December 2026
+Last updated: 15 December 2026
 
 Yumu Drop is developed under the **YEETS! Games** brand. For privacy
 questions and deletion requests, contact
@@ -53,6 +53,22 @@ DON'T ASK AGAIN preference. This limits repeated reminders. These reminder
 details are not sent to the server.
 
 <a id="ads"></a>
+
+## Ad removal through Google Play (in versions offering this feature)
+
+One-time ad removal is purchased through Google Play. Google handles payment
+and the purchase account; the game does not receive your card details.
+To verify, restore and keep access offline, the game stores the signed
+purchase record on your device: product, package, purchase token, order
+number/time when present, and Google's signature. It checks ownership with
+Google Play on launch and return to the app. This record is not sent to
+Supabase or joined to your Coin wallet or leaderboard account. Linking your
+wallet to Google in the game is not required; restoration uses the same
+Play account. A successful Play query showing the entitlement is gone
+removes the local record. Uninstalling or clearing app data also removes
+it, but does not erase the Play purchase record or refund process. Without
+network access, the last verified entitlement is kept. Ad removal covers
+only interstitial ads between rounds; optional rewarded ads remain.
 
 ## Ads
 
@@ -152,7 +168,13 @@ no reminder comes, even if you leave later.
 ## Coin wallet
 
 Coin is an in-game score: you earn it by playing and spend it on costumes
-and themes. It cannot be bought with real money and has no monetary value.
+and themes, as well as profile avatars. It cannot be bought with real money and has no monetary value.
+
+In versions offering profile avatars for Coin, the purchased avatar product
+ID and Coin transaction are stored in the same wallet. The device may keep
+an avatar selection awaiting wallet confirmation; the selection alone does
+not grant ownership. Local avatars earned earlier or through ads are kept
+separate.
 
 The wallet is optional and opens only when you select **OPEN WALLET**
 (CÜZDANI AÇ). A separate anonymous account, apart from the leaderboard, is

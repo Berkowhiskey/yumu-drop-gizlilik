@@ -2,7 +2,7 @@
 
 [English](privacy-policy.md) · [Kullanım koşulları](kullanim-kosullari.md) · [Verilerini silme](#silme)
 
-Son güncelleme: 12 Aralık 2026
+Son güncelleme: 15 Aralık 2026
 
 Yumu Drop, **YEETS! Games** markasıyla geliştirilir. Gizlilik ve veri silme
 başvuruları için [yeetsgames45@gmail.com](mailto:yeetsgames45@gmail.com)
@@ -47,6 +47,22 @@ sınırlamak için cüzdan kimliğine göre ilk görülen UTC günü, ilk oturum
 etiketi (giriş anahtarı değildir), gösterim sayısı, kullanılmış hatırlatma
 türleri ve BİR DAHA SORMA tercihi cihazında tutulur. Bu hatırlatma
 bilgileri sunucuya gönderilmez.
+
+## Google Play ile reklam kaldırma (özelliği sunan sürümlerde)
+
+Tek seferlik reklam kaldırma satın alımı Google Play üzerinden yapılır.
+Ödeme ve satın alma hesabını Google işler; kart bilgilerin oyuna gelmez.
+Oyun hakkını doğrulamak, geri yüklemek ve çevrimdışı korumak için imzalı
+satın alma kaydını (ürün, paket, satın alma token'ı, kayıtta varsa sipariş
+numarası/zamanı ve Google imzası) cihazında saklar. Oyun açıldığında ve geri
+döndüğünde sahipliği Google Play'e sorar. Bu kayıt Supabase'e gönderilmez;
+Coin cüzdanınla veya sıralama hesabınla birleştirilmez. Satın alma için
+oyunda Google-cüzdan bağlantısı gerekmez; aynı Play hesabından geri yüklenir.
+Başarılı Play sorgusu hakkın kalktığını gösterirse yerel kayıt silinir.
+Uygulamayı kaldırmak/verilerini temizlemek de yerel kaydı kaldırır; Play'deki
+satın alma kaydını veya iade sürecini silmez. Ağ yoksa son doğrulanmış hak
+korunur. Reklam kaldırma yalnız tur sonu geçiş reklamlarını kapsar; istersen
+seçeceğin ödüllü reklamlar devam eder.
 
 <a id="reklamlar"></a>
 
@@ -139,8 +155,13 @@ Bir kez katıldıysan, sonra ayrılsan da hatırlatma gelmez.
 
 ## Coin cüzdanı
 
-Coin oyun içi bir puandır: oynayarak kazanılır, görünüm ve tema almak için
+Coin oyun içi bir puandır: oynayarak kazanılır, görünüm, tema ve profil avatarı almak için
 harcanır. Gerçek parayla satın alınamaz ve parasal değeri yoktur.
+
+Coin ile profil avatarı sunan sürümlerde satın alınan avatarın ürün kimliği
+ve Coin hareketi aynı cüzdanda tutulur. Yerel dosyada cüzdanı bekleyen avatar
+seçimi kalabilir; bu seçim tek başına sahiplik vermez. Reklamla ve önceden
+kazanılmış yerel avatarlar ayrı korunur.
 
 Cüzdan isteğe bağlıdır ve yalnızca **CÜZDANI AÇ** dediğinde açılır. Bunun
 için sıralamadan ayrı, anonim bir hesap oluşturulur; ad, e-posta veya telefon
