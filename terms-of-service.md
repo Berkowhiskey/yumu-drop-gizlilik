@@ -2,7 +2,7 @@
 
 [Türkçe](kullanim-kosullari.md) · [Privacy policy](privacy-policy.md)
 
-Last updated: 4 December 2026
+Last updated: 25 December 2026
 
 The rules for playing Yumu Drop, using its online features and accessing
 digital content.
@@ -13,9 +13,9 @@ digital content.
 >
 > The game contains ads; rewarded ads are optional. Coin is an in-game score
 > earned by playing: it cannot be bought with real money and has no monetary
-> value. This version has no real-money purchases; the purchase terms below
-> apply once that feature is added. A preview or "coming soon" label is not a
-> purchase.
+> value. From version 0.6.1, the only item that may be offered for real money is
+> a one-time ad removal; earlier versions have no real-money purchases. A
+> preview or "coming soon" label is not a purchase.
 >
 > This summary does not replace the full terms below.
 
@@ -125,9 +125,16 @@ transfer to a released version.
 
 ## 07 · Real-money purchases and refunds
 
-**This version has no real-money payments.** If purchases are added, you may
-be offered Coin packs or specific digital items; these terms will be updated
-before then. There is no obligation to buy them to agree to these terms.
+**Remove Ads.** From version 0.6.1, the game may offer a one-time ad removal
+product through Google Play; earlier versions have no real-money payments. It
+removes only the interstitial ads between runs; optional ads for an extra life
+and for unlocking items remain. It is not a subscription. The entitlement
+belongs to the Google Play account that bought it and is restored with the same
+account.
+
+Coin is not sold for real money. If Coin packs or other items are added, these
+terms will be updated before then. You do not need to buy anything to agree to
+these terms.
 
 Before confirming a purchase, check the item, amount, total price, currency
 and any taxes shown in the authorized checkout. The checkout price is the

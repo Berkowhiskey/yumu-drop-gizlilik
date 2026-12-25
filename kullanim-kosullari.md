@@ -2,7 +2,7 @@
 
 [English](terms-of-service.md) · [Gizlilik politikası](gizlilik-politikasi.md)
 
-Son güncelleme: 4 Aralık 2026
+Son güncelleme: 25 Aralık 2026
 
 Yumu Drop'u oynama, çevrimiçi özellikleri kullanma ve dijital içeriklere
 erişme koşulları.
@@ -13,9 +13,9 @@ erişme koşulları.
 >
 > Oyun reklam içerir; ödüllü reklamlar isteğe bağlıdır. Coin oynayarak
 > kazanılan bir oyun içi puandır: gerçek parayla alınamaz ve parasal değeri
-> yoktur. Bu sürümde gerçek parayla satın alma yoktur; aşağıdaki satın alma
-> koşulları bu özellik eklendiğinde uygulanır. Önizleme veya "yakında"
-> etiketi bir satın alma değildir.
+> yoktur. 0.6.1 sürümünden itibaren gerçek parayla yalnızca tek seferlik
+> reklam kaldırma ürünü sunulabilir; önceki sürümlerde gerçek parayla satın
+> alma yoktur. Önizleme veya "yakında" etiketi bir satın alma değildir.
 >
 > Bu özet, aşağıdaki koşulların tamamının yerine geçmez.
 
@@ -128,9 +128,15 @@ yayımlanan sürüme aktarılacağı taahhüdünü oluşturmaz.
 
 ## 07 · Gerçek parayla satın alma ve iadeler
 
-**Bu sürümde gerçek parayla ödeme yoktur.** Satın alma eklendiğinde Coin
-paketleri veya belirli dijital ürünler sunulabilir; bu koşullar ondan önce
-güncellenir. Bu koşulları kabul etmek için satın alma yapmanız gerekmez.
+**Reklamları kaldır.** 0.6.1 sürümünden itibaren oyun, Google Play üzerinden
+tek seferlik bir reklam kaldırma ürünü sunabilir; önceki sürümlerde gerçek
+parayla ödeme yoktur. Ürün yalnızca turlar arasındaki geçiş reklamlarını
+kaldırır; isteğe bağlı can ve ürün açma reklamları kalır. Abonelik değildir.
+Hak, satın alan Google Play hesabına bağlıdır ve aynı hesapla geri yüklenir.
+
+Coin gerçek parayla satılmaz. Coin paketleri veya başka ürünler eklenirse bu
+koşullar ondan önce güncellenir. Bu koşulları kabul etmek için satın alma
+yapmanız gerekmez.
 
 Satın almayı onaylamadan önce yetkili ödeme ekranındaki ürünü, miktarı,
 toplam fiyatı, para birimini ve vergileri kontrol edin. İşlemde ödeme
